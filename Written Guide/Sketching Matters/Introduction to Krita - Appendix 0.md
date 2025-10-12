@@ -1,1 +1,0 @@
-All edits for videos in the format 0.X after the scripts have been published are included in this file.
