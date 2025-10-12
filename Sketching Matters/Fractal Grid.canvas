@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"06756c46027ad318","type":"file","file":"Sketching Matters/Intro - 0.X/Sketching Matters - 0.0.md","x":-85,"y":-72,"width":400,"height":272},
+		{"id":"44dd49d61590418e","type":"file","file":"Sketching Matters/Intro - 0.X/Introduction to Krita - 0.1 - Downloading Krita.md","x":-580,"y":-72,"width":420,"height":292},
+		{"id":"eb35c1632e92cf64","type":"file","file":"Sketching Matters/Intro - 0.X/Introduction to Krita - 0.2 - Setting up a Krita document.md","x":-540,"y":-540,"width":400,"height":400},
+		{"id":"55d1eae54acc65ac","type":"file","file":"Sketching Matters/Intro - 0.X/Introduction to Krita - 0.3 - Opening an Image.md","x":-60,"y":-540,"width":400,"height":400},
+		{"id":"631695c4f7768234","type":"file","file":"Sketching Matters/Intro - 0.X/Introduction to Krita - 0.4 - Navigation.md","x":420,"y":-220,"width":400,"height":400},
+		{"id":"84721862480aeaed","type":"file","file":"Sketching Matters/Intro - 0.X/Introduction to Krita - 0.6 - Krita Handbook.md","x":-340,"y":335,"width":400,"height":400},
+		{"id":"342f0fa0e79a9e06","type":"file","file":"Sketching Matters/Intro - 0.X/Introduction to Krita - 0.5 - The Action Menu.md","x":140,"y":335,"width":400,"height":400},
+		{"id":"4ab763c3406427c5","type":"file","file":"Sketching Matters/Database.base","x":1080,"y":-880,"width":655,"height":740},
+		{"id":"787f680301e6f83c","x":-210,"y":-680,"width":210,"height":80,"color":"3","type":"text","text":"# Cluster 0.X"},
+		{"id":"3e2cc0d84ee07509","x":1981,"y":628,"width":400,"height":400,"type":"file","file":"Sketching Matters/Intro - 1.X/Introduction to Krita - 1.1 - Toolbox, Part 1.md"},
+		{"id":"0da1d71be50f114f","x":1560,"y":1054,"width":412,"height":400,"type":"file","file":"Sketching Matters/Intro - 1.X/Introduction to Krita - 1.2 - Toolbox, Part 2.md"},
+		{"id":"b4df62a57aeb38d9","x":1008,"y":1054,"width":400,"height":400,"type":"file","file":"Sketching Matters/Intro - 1.X/Introduction to Krita - 1.3 - Toolbox, Part 3.md"},
+		{"id":"8893eeaca85c88cd","x":1408,"y":428,"width":400,"height":400,"type":"file","file":"Sketching Matters/Intro - 1.X/Introduction to Krita - 1.0 - Layers.md"},
+		{"id":"319249dfd11398e9","x":1560,"y":275,"width":250,"height":60,"color":"2","type":"text","text":"# Cluster 1.X"}
+	],
+	"edges":[
+		{"id":"ed13032410969287","fromNode":"06756c46027ad318","fromSide":"left","toNode":"44dd49d61590418e","toSide":"right"},
+		{"id":"aa6032cfed28a781","fromNode":"44dd49d61590418e","fromSide":"top","toNode":"eb35c1632e92cf64","toSide":"bottom"},
+		{"id":"a7cc4ca0dc9944ea","fromNode":"eb35c1632e92cf64","fromSide":"right","toNode":"55d1eae54acc65ac","toSide":"left"},
+		{"id":"ecaea45e9589d10a","fromNode":"55d1eae54acc65ac","fromSide":"right","toNode":"631695c4f7768234","toSide":"left"},
+		{"id":"f406da6399d9fc33","fromNode":"631695c4f7768234","fromSide":"bottom","toNode":"342f0fa0e79a9e06","toSide":"top"},
+		{"id":"b6f278113cd4f230","fromNode":"342f0fa0e79a9e06","fromSide":"left","toNode":"84721862480aeaed","toSide":"right"},
+		{"id":"f9401f62d7548abc","fromNode":"787f680301e6f83c","fromSide":"bottom","toNode":"06756c46027ad318","toSide":"right"},
+		{"id":"2b7854ff425cb332","fromNode":"8893eeaca85c88cd","fromSide":"right","toNode":"3e2cc0d84ee07509","toSide":"left"},
+		{"id":"800b48d0018b2cc3","fromNode":"3e2cc0d84ee07509","fromSide":"bottom","toNode":"0da1d71be50f114f","toSide":"right"},
+		{"id":"53bb9109e4fb311d","fromNode":"0da1d71be50f114f","fromSide":"left","toNode":"b4df62a57aeb38d9","toSide":"right"},
+		{"id":"c666e4f2db50606f","fromNode":"b4df62a57aeb38d9","fromSide":"right","toNode":"3e2cc0d84ee07509","toSide":"right"}
+	]
+}
