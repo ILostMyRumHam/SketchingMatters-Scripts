@@ -5,3 +5,6 @@ views:
       - file.name
       - file.mtime
       - file.tags
+    sort:
+      - property: file.mtime
+        direction: DESC

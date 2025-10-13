@@ -1,2483 +1,2493 @@
+---
+aliases:
+  - Action
+  - Actions
+  - action
+  - actions
+---
 ```python
-# Run this in the Krita scripter tool for a list of all available PyQT actions
 actions_list = Krita.actions()
+actions_list.sort(key=lambda x: x.objectName())
 
+print("# Actions")
 for i in actions_list:
-  name = i.objectName()
-  tooltip = i.toolTip()
-  print(f'{name=}\n {tooltip=}')
+	name = i.objectName()
+	
+	tooltip = i.toolTip()
+	
+	print(f'> {name=}\n+ {tooltip=}')
 ```
-#  PyQt Actions listed
 
-  
->save_incremental_version
+# Actions
 
-+ Save Incremental Version (Ctrl+Alt+S)
+> name='BrushesAndStuff'
 
->save_incremental_backup
++ tooltip='Hide Brushes and Stuff Toolbar'
 
-+ Save Incremental Backup (F4)
+> name='EditLayerMetaData'
 
->tablet_debugger
++ tooltip='Edit metadata'
 
-+ Toggle Tablet Debugger (Ctrl+Shift+T)
+> name='InteractionTool'
 
->create_template
++ tooltip='Select Shapes Tool'
 
-+ Create Template From Image
+> name='KarbonCalligraphyTool'
 
->create_copy
++ tooltip='Calligraphy'
 
-+ Create Copy From Current Image
+> name='KisAssistantTool'
 
->open_resources_directory
++ tooltip='Assistant Tool (Ctrl+Alt+Num+2)'
 
-+ Opens a file browser at the location Krita saves resources such as brushes to.
+> name='KisToolCrop'
 
->rotate_canvas_right
++ tooltip='Crop the image to an area (C)'
 
-+ Rotate Canvas Right (Ctrl+])
+> name='KisToolEncloseAndFill'
 
->rotate_canvas_left
++ tooltip='Enclose and Fill Tool'
 
-+ Rotate Canvas Left (Ctrl+[)
+> name='KisToolPath'
 
->reset_canvas_rotation
++ tooltip='Bezier Curve Tool. Shift-mouseclick or double-click ends the curve.'
 
-+ Reset Canvas Rotation
+> name='KisToolPencil'
 
->wrap_around_mode
++ tooltip='Freehand Path Tool'
 
-+ Wrap Around Mode (Shift+W)
+> name='KisToolPolygon'
 
->wrap_around_hv_axis
++ tooltip='Polygon Tool. Shift-mouseclick ends the polygon.'
 
-+ Wrap Around Both Directions
+> name='KisToolPolyline'
 
->wrap_around_h_axis
++ tooltip='Polyline Tool. Shift-mouseclick ends the polyline.'
 
-+ Wrap Around Horizontally
+> name='KisToolSelectContiguous'
 
->wrap_around_v_axis
++ tooltip='Contiguous Selection Tool'
 
-+ Wrap Around Vertically
+> name='KisToolSelectElliptical'
 
->level_of_detail_mode
++ tooltip='Elliptical Selection Tool (J)'
 
-+ Instant Preview Mode (Shift+L)
+> name='KisToolSelectMagnetic'
 
->softProof
++ tooltip='Magnetic Curve Selection Tool'
 
-+ Turns on Soft Proofing (Ctrl+Y)
+> name='KisToolSelectOutline'
 
->gamutCheck
++ tooltip='Freehand Selection Tool (S)'
 
-+ Turns on warnings for colours out of proofed gamut, needs soft proofing to be turned on. (Ctrl+Shift+Y)
+> name='KisToolSelectPath'
 
->showStatusBar
++ tooltip='Bezier Curve Selection Tool'
 
-+ Show or hide the status bar
+> name='KisToolSelectPolygonal'
 
->view_show_canvas_only
++ tooltip='Polygonal Selection Tool'
 
-+ Show just the canvas or the whole window (Tab)
+> name='KisToolSelectRectangular'
 
->ruler_pixel_multiple2
++ tooltip='Rectangular Selection Tool (Ctrl+R)'
 
-+ Use multiple of 2 for pixel scale
+> name='KisToolSelectSimilar'
 
->view_ruler
++ tooltip='Similar Colour Selection Tool'
 
-+ Show Rulers
+> name='KisToolTransform'
 
->rulers_track_mouse
++ tooltip='Transform a layer or a selection (Ctrl+T)'
 
-+ Rulers Track Pointer
+> name='KritaFill/KisToolFill'
 
->zoom_to_100pct
++ tooltip='Fill a contiguous area of colour with a colour, or fill a selection. (F)'
 
-+ Zoom to 100% (Ctrl+0)
+> name='KritaFill/KisToolGradient'
 
->view_zoom_in
++ tooltip='Draw a gradient. (G)'
 
-+ Zoom In (Ctrl+=)
+> name='KritaSelected/KisToolColorSampler'
 
->view_zoom_out
++ tooltip='Sample a colour from the image or current layer (P)'
 
-+ Zoom Out (Ctrl+-)
+> name='KritaShape/KisToolBrush'
 
->zoom_to_fit
++ tooltip='Freehand Brush Tool (B)'
 
-+ Fit Canvas to View
+> name='KritaShape/KisToolDyna'
 
->zoom_to_fit_width
++ tooltip='Dynamic Brush Tool'
 
-+ Fit Canvas to View Width
+> name='KritaShape/KisToolEllipse'
 
->zoom_to_fit_height
++ tooltip='Ellipse Tool (Shift+J)'
 
-+ Fit Canvas to View Height
+> name='KritaShape/KisToolLazyBrush'
 
->toggle_zoom_to_fit
++ tooltip='Colourise Mask Tool'
 
-+ Toggle Fit to View
+> name='KritaShape/KisToolLine'
 
->reset_display
++ tooltip='Line Tool'
 
-+ Reset zoom, rotation, and mirroring to their default states.
+> name='KritaShape/KisToolMeasure'
 
->view_print_size
++ tooltip='Measure the distance between two points'
 
-+ Map the canvas display to print size, based on the image resolution.
+> name='KritaShape/KisToolMultiBrush'
 
->settings_active_author
++ tooltip='Multibrush Tool (Q)'
 
-+ Active Author Profile
+> name='KritaShape/KisToolRectangle'
 
->view_pixel_grid
++ tooltip='Rectangle Tool (Shift+R)'
 
-+ Show Pixel Grid
+> name='KritaShape/KisToolSmartPatch'
 
->toggle_fg_bg
++ tooltip='Smart Patch Tool'
 
-+ Swap foreground and background colours (X)
+> name='KritaTransform/KisToolMove'
 
->reset_fg_bg
++ tooltip='Move a layer (T)'
 
-+ Set foreground and background colours to black and white (D)
+> name='LayerGroupSwitcher/next'
 
->toggle_brush_outline
++ tooltip='Move into next group'
 
-+ Disable the brush outline, or enable the previously used brush outline shape if already disabled
+> name='LayerGroupSwitcher/previous'
 
->filter_apply_again
++ tooltip='Move into previous group'
 
-+ Apply Filter Again (Ctrl+F)
+> name='Next Blending Mode'
 
->filter_apply_reprompt
++ tooltip='Next Blending Mode (Alt+Shift++)'
 
-+ Reapply Last Used Filter with Prompt for Configuration
+> name='PanTool'
 
->adjust_filters
++ tooltip='Pan Tool'
 
-+ Adjust
+> name='PathTool'
 
->krita_filter_asc-cdl
++ tooltip='Edit Shapes Tool'
 
-+ Slope, Offset, Power Filter
+> name='Previous Blending Mode'
 
->krita_filter_autocontrast
++ tooltip='Previous Blending Mode (Alt+Shift+-)'
 
-+ Auto Contrast
+> name='QMic'
 
->blur_filters
++ tooltip="Start G'Mic-Qt"
 
-+ Blur
+> name='QMicAgain'
 
->krita_filter_blur
++ tooltip="Apply the last G'Mic-Qt action again"
 
-+ Blur
+> name='RenameCurrentLayer'
 
->krita_filter_burn
++ tooltip='Rename current layer (F2)'
 
-+ Burn
+> name='Select Behind Blending Mode'
 
->krita_filter_colorbalance
++ tooltip='Select Behind Blending Mode (Alt+Shift+Q)'
 
-+ Colour Balance (Ctrl+B)
+> name='Select Clear Blending Mode'
 
->color_filters
++ tooltip='Select Clear Blending Mode (Alt+Shift+R)'
 
-+ Colours
+> name='Select Color Blending Mode'
 
->krita_filter_colortoalpha
++ tooltip='Select Colour Blending Mode (Alt+Shift+C)'
 
-+ Colour to Alpha
+> name='Select Color Burn Blending Mode'
 
->krita_filter_colortransfer
++ tooltip='Select Colour Burn Blending Mode (Alt+Shift+B)'
 
-+ Colour Transfer
+> name='Select Color Dodge Blending Mode'
 
->krita_filter_crosschannel
++ tooltip='Select Colour Dodge Blending Mode (Alt+Shift+D)'
 
-+ Cross-channel adjustment Filter
+> name='Select Darken Blending Mode'
 
->krita_filter_desaturate
++ tooltip='Select Darken Blending Mode (Alt+Shift+K)'
 
-+ Desaturate (Ctrl+Shift+U)
+> name='Select Difference Blending Mode'
 
->krita_filter_dodge
++ tooltip='Select Difference Blending Mode (Alt+Shift+E)'
 
-+ Dodge
+> name='Select Dissolve Blending Mode'
 
->edge_filters
++ tooltip='Select Dissolve Blending Mode (Alt+Shift+I)'
 
-+ Edge Detection
+> name='Select Exclusion Blending Mode'
 
->krita_filter_edge detection
++ tooltip='Select Exclusion Blending Mode (Alt+Shift+X)'
 
-+ Edge Detection
+> name='Select Hard Light Blending Mode'
 
->emboss_filters
++ tooltip='Select Hard Light Blending Mode (Alt+Shift+H)'
 
-+ Emboss
+> name='Select Hard Mix Blending Mode'
 
->krita_filter_emboss
++ tooltip='Select Hard Mix Blending Mode (Alt+Shift+L)'
 
-+ Emboss with Variable Depth
+> name='Select Hard Overlay Blending Mode'
 
->krita_filter_emboss all directions
++ tooltip='Select Hard Overlay Blending Mode (Alt+Shift+P)'
 
-+ Emboss in All Directions
+> name='Select Hue Blending Mode'
 
->krita_filter_emboss horizontal and vertical
++ tooltip='Select Hue Blending Mode (Alt+Shift+U)'
 
-+ Emboss Horizontal & Vertical
+> name='Select Lighten Blending Mode'
 
->krita_filter_emboss horizontal only
++ tooltip='Select Lighten Blending Mode (Alt+Shift+G)'
 
-+ Emboss Horizontal Only
+> name='Select Linear Burn Blending Mode'
 
->krita_filter_emboss laplascian
++ tooltip='Select Linear Burn Blending Mode (Alt+Shift+A)'
 
-+ Emboss (Laplacian)
+> name='Select Linear Dodge Blending Mode'
 
->krita_filter_emboss vertical only
++ tooltip='Select Linear Dodge Blending Mode (Alt+Shift+W)'
 
-+ Emboss Vertical Only
+> name='Select Linear Light Blending Mode'
 
->krita_filter_gaussian blur
++ tooltip='Select Linear Light Blending Mode (Alt+Shift+J)'
 
-+ Gaussian Blur
+> name='Select Luminosity Blending Mode'
 
->krita_filter_gaussianhighpass
++ tooltip='Select Luminosity Blending Mode (Alt+Shift+Y)'
 
-+ Gaussian High Pass Filter
+> name='Select Multiply Blending Mode'
 
->enhance_filters
++ tooltip='Select Multiply Blending Mode (Alt+Shift+M)'
 
-+ Enhance
+> name='Select Normal Blending Mode'
 
->krita_filter_gaussiannoisereducer
++ tooltip='Select Normal Blending Mode (Alt+Shift+N)'
 
-+ Gaussian Noise Reduction
+> name='Select Overlay Blending Mode'
 
->map_filters
++ tooltip='Select Overlay Blending Mode (Alt+Shift+O)'
 
-+ Map
+> name='Select Pin Light Blending Mode'
 
->krita_filter_gradientmap
++ tooltip='Select Pin Light Blending Mode (Alt+Shift+Z)'
 
-+ Gradient Map Filter
+> name='Select Saturation Blending Mode'
 
->artistic_filters
++ tooltip='Select Saturation Blending Mode (Alt+Shift+T)'
 
-+ Artistic
+> name='Select Screen Blending Mode'
 
->krita_filter_halftone
++ tooltip='Select Screen Blending Mode (Alt+Shift+S)'
 
-+ Halftone Filter
+> name='Select Soft Light Blending Mode'
 
->krita_filter_height to normal
++ tooltip='Select Soft Light Blending Mode (Alt+Shift+F)'
 
-+ Height to Normal Map Filter
+> name='Select Vivid Light Blending Mode'
 
->krita_filter_hsvadjustment
++ tooltip='Select Vivid Light Blending Mode (Alt+Shift+V)'
 
-+ HSV Adjustment (Ctrl+U)
+> name='SvgTextTool'
 
->krita_filter_indexcolors
++ tooltip='Text Tool'
 
-+ Index Colours
+> name='ToolReferenceImages'
 
->krita_filter_invert
++ tooltip='Reference Images Tool'
 
-+ Invert (Ctrl+I)
+> name='ZoomTool'
 
->krita_filter_lens blur
++ tooltip='Zoom Tool'
 
-+ Lens Blur
+> name='activateNextLayer'
 
->krita_filter_levels
++ tooltip='Activate next layer (PgUp)'
 
-+ Levels (Ctrl+L)
+> name='activateNextSiblingLayer'
 
->krita_filter_maximize
++ tooltip='Activate next sibling layer'
 
-+ Maximise Channel
+> name='activatePreviousLayer'
 
->krita_filter_mean removal
++ tooltip='Activate previous layer (PgDown)'
 
-+ Mean Removal
+> name='activatePreviousSiblingLayer'
 
->krita_filter_minimize
++ tooltip='Activate previous sibling layer'
 
-+ Minimise Channel
+> name='activate_preset_0'
 
->krita_filter_motion blur
++ tooltip=' (Ctrl+Alt+0)'
 
-+ Motion Blur
+> name='activate_preset_1'
 
->other_filters
++ tooltip=' (Ctrl+Alt+1)'
 
-+ Other
+> name='activate_preset_2'
 
->krita_filter_noise
++ tooltip=' (Ctrl+Alt+2)'
 
-+ Random Noise
+> name='activate_preset_3'
 
->krita_filter_normalize
++ tooltip=' (Ctrl+Alt+3)'
 
-+ Normalise Filter
+> name='activate_preset_4'
 
->krita_filter_oilpaint
++ tooltip=' (Ctrl+Alt+4)'
 
-+ Oilpaint
+> name='activate_preset_5'
 
->krita_filter_palettize
++ tooltip=' (Ctrl+Alt+5)'
 
-+ Palettise Filter
+> name='activate_preset_6'
 
->krita_filter_perchannel
++ tooltip=' (Ctrl+Alt+6)'
 
-+ Colour Adjustment curves (Ctrl+M)
+> name='activate_preset_7'
 
->krita_filter_phongbumpmap
++ tooltip=' (Ctrl+Alt+7)'
 
-+ Phong Bumpmap
+> name='activate_preset_8'
 
->krita_filter_pixelize
++ tooltip=' (Ctrl+Alt+8)'
 
-+ Pixelise
+> name='activate_preset_9'
 
->krita_filter_posterize
++ tooltip=' (Ctrl+Alt+9)'
 
-+ Posterise
+> name='add_blank_frame'
 
->krita_filter_raindrops
++ tooltip='Add blank frame'
 
-+ Raindrops
+> name='add_duplicate_frame'
 
->krita_filter_randompick
++ tooltip='Add duplicate frame'
 
-+ Random Pick
+> name='add_new_adjustment_layer'
 
->krita_filter_resettransparent
++ tooltip='Add a new Filter Layer'
 
-+ Reset Transparent
+> name='add_new_clone_layer'
 
->krita_filter_roundcorners
++ tooltip='Add a new Clone Layer'
 
-+ Round Corners
+> name='add_new_colorize_mask'
 
->krita_filter_sharpen
++ tooltip='Add a new Colourise Mask'
 
-+ Sharpen
+> name='add_new_file_layer'
 
->krita_filter_smalltiles
++ tooltip='Add a new File Layer'
 
-+ Small Tiles
+> name='add_new_fill_layer'
 
->krita_filter_threshold
++ tooltip='Add a new Fill Layer'
 
-+ Threshold Filter
+> name='add_new_filter_mask'
 
->krita_filter_unsharp
++ tooltip='Add a new Filter Mask'
 
-+ Unsharp Mask
+> name='add_new_group_layer'
 
->krita_filter_wave
++ tooltip='Add a new Group Layer'
 
-+ Wave
+> name='add_new_paint_layer'
 
->krita_filter_waveletnoisereducer
++ tooltip='Add a new Paint Layer (Ins)'
 
-+ Wavelet Noise Reducer
+> name='add_new_selection_mask'
 
->edit_cut
++ tooltip='Add a new Local Selection'
 
-+ Cut selection to clipboard (Ctrl+X)
+> name='add_new_shape_layer'
 
->edit_copy
++ tooltip='Add a new Vector Layer (Shift+Ins)'
 
-+ Copy selection to clipboard (Ctrl+C)
+> name='add_new_transform_mask'
 
->edit_paste
++ tooltip='Add a new Transform Mask'
 
-+ Paste clipboard content (Ctrl+V)
+> name='add_new_transparency_mask'
 
->copy_sharp
++ tooltip='Add a new Transparency Mask'
 
-+ Copy (sharp)
+> name='add_scalar_keyframes'
 
->cut_sharp
++ tooltip='Adds keyframe to control scalar property'
 
-+ Cut (sharp)
+> name='adjust_filters'
 
->paste_new
++ tooltip='Adjust'
 
-+ Paste into New Image (Ctrl+Shift+N)
+> name='artistic_filters'
 
->paste_at
++ tooltip='Artistic'
 
-+ Paste at cursor (Ctrl+Alt+V)
+> name='auto_key'
 
->paste_into
++ tooltip='Auto Frame Mode'
 
-+ Paste into Active Layer
+> name='blur_filters'
 
->paste_as_reference
++ tooltip='Blur'
 
-+ Paste as Reference Image (Ctrl+Shift+R)
+> name='borderselection'
 
->paste_shape_style
++ tooltip='Border Selection'
 
-+ Paste Shape Style
+> name='brushslider1'
 
->copy_merged
++ tooltip='Brush option slider 1'
 
-+ Copy merged (Ctrl+Shift+C)
+> name='brushslider2'
 
->select_all
++ tooltip='Brush option slider 2'
 
-+ Select All (Ctrl+A)
+> name='brushslider3'
 
->deselect
++ tooltip='Brush option slider 3'
 
-+ Deselect (Ctrl+D)
+> name='brushslider4'
 
->clear
++ tooltip='Brush option slider 4'
 
-+ Clear (Del)
+> name='buginfo'
 
->reselect
++ tooltip='Show Krita log for bug reports.'
 
-+ Reselect (Ctrl+Shift+D)
+> name='calligraphy_decrease_angle'
 
->invert_selection
++ tooltip='Calligraphy: decrease angle'
 
-+ Invert current selection (Ctrl+Shift+I)
+> name='calligraphy_decrease_width'
 
->copy_selection_to_new_layer
++ tooltip='Calligraphy: decrease width'
 
-+ Copy Selection to New Layer (Ctrl+Alt+J)
+> name='calligraphy_increase_angle'
 
->cut_selection_to_new_layer
++ tooltip='Calligraphy: increase angle'
 
-+ Cut Selection to New Layer (Ctrl+Shift+J)
+> name='calligraphy_increase_width'
 
->fill_selection_foreground_color
++ tooltip='Calligraphy: increase width'
 
-+ Fill with Foreground Colour (Shift+Backspace)
+> name='canvassize'
 
->fill_selection_background_color
++ tooltip='Resize Canvas (Ctrl+Alt+C)'
 
-+ Fill with Background Colour (Backspace)
+> name='chooseBackgroundColor'
 
->fill_selection_pattern
++ tooltip='Choose Background Colour'
 
-+ Fill with Pattern
+> name='chooseForegroundColor'
 
->fill_selection_foreground_color_opacity
++ tooltip='Choose Foreground Colour'
 
-+ Fill with Foreground Colour (Opacity) (Ctrl+Shift+Backspace)
+> name='clear'
 
->fill_selection_background_color_opacity
++ tooltip='Clear (Del)'
 
-+ Fill with Background Colour (Opacity) (Ctrl+Backspace)
+> name='clear_animation_cache'
 
->fill_selection_pattern_opacity
++ tooltip='Clear entire animation cache. Useful for debugging.'
 
-+ Fill with Pattern (Opacity)
+> name='clones_array'
 
->stroke_shapes
++ tooltip='Clones Array'
 
-+ Stroke selected shapes
+> name='color_filters'
 
->toggle_display_selection
++ tooltip='Colours'
 
-+ Display Selection (Ctrl+H)
+> name='color_space'
 
->resizeimagetoselection
++ tooltip='Plugin to change colour space of selected documents.'
 
-+ Trim to Selection
+> name='colorrange'
 
->edit_selection
++ tooltip='Select from Colour Range'
 
-+ Edit Selection
+> name='command_bar_open'
 
->convert_to_vector_selection
++ tooltip='Open the command bar to search through actions. (Ctrl+Return)'
 
-+ Convert to Vector Selection
+> name='composite_actions'
 
->convert_to_raster_selection
++ tooltip='Brush composite'
 
-+ Convert to Raster Selection
+> name='convert-to-path'
 
->convert_shapes_to_vector_selection
++ tooltip='To Path (P)'
 
-+ Convert Shapes to Vector Selection
+> name='convert_group_to_animated'
 
->convert_selection_to_shape
++ tooltip='Convert child layers into animation frames'
 
-+ Convert to Shape
+> name='convert_selection_to_shape'
 
->toggle-selection-overlay-mode
++ tooltip='Convert to Shape'
 
-+ Toggle Selection Display Mode
+> name='convert_shapes_to_vector_selection'
 
->stroke_selection
++ tooltip='Convert Shapes to Vector Selection'
 
-+ Stroke selection
+> name='convert_to_animated'
 
->view_show_guides
++ tooltip='Convert layer into animation frames'
 
-+ Show or hide guides
+> name='convert_to_file_layer'
 
->view_lock_guides
++ tooltip='Saves out the layers into a new image and then references that image.'
 
-+ Lock or unlock guides
+> name='convert_to_filter_mask'
 
->view_snap_to_guides
++ tooltip='to Filter Mask'
 
-+ Snap cursor to guides position
+> name='convert_to_paint_layer'
 
->show_snap_options_popup
++ tooltip='to Paint Layer'
 
-+ Show Snap Options Popup (Shift+S)
+> name='convert_to_raster_selection'
 
->view_snap_orthogonal
++ tooltip='Convert to Raster Selection'
 
-+ Snap Orthogonal
+> name='convert_to_selection_mask'
 
->view_snap_node
++ tooltip='to Selection Mask'
 
-+ Snap Node
+> name='convert_to_transparency_mask'
 
->view_snap_extension
++ tooltip='to Transparency Mask'
 
-+ Snap Extension
+> name='convert_to_vector_selection'
 
->view_snap_intersection
++ tooltip='Convert to Vector Selection'
 
-+ Snap Intersection
+> name='copy_columns_to_clipboard'
 
->view_snap_bounding_box
++ tooltip='Copy columns to clipboard'
 
-+ Snap Bounding Box
+> name='copy_frames'
 
->view_snap_image_bounds
++ tooltip='Copy frames to clipboard'
 
-+ Snap Image Bounds
+> name='copy_frames_as_clones'
 
->view_snap_image_center
++ tooltip='Clone frames to clipboard'
 
-+ Snap Image Centre
+> name='copy_layer_clipboard'
 
->view_snap_to_pixel
++ tooltip='Copy layer to clipboard'
 
-+ Snap Pixel
+> name='copy_layer_style'
 
->flatten_image
++ tooltip='Copy Layer Style from the Current Node'
 
-+ Flatten image (Ctrl+Shift+E)
+> name='copy_merged'
 
->merge_layer
++ tooltip='Copy merged (Ctrl+Shift+C)'
 
-+ Merge with Layer Below (Ctrl+E)
+> name='copy_selection_to_new_layer'
 
->flatten_layer
++ tooltip='Copy Selection to New Layer (Ctrl+Alt+J)'
 
-+ Flatten Layer
+> name='copy_sharp'
 
->save_groups_as_images
++ tooltip='Copy (sharp)'
 
-+ Save Group Layers
+> name='crashlog'
 
->convert_group_to_animated
++ tooltip='Show crash log for bug reports.'
 
-+ Convert child layers into animation frames
+> name='create_copy'
 
->resizeimagetolayer
++ tooltip='Create Copy From Current Image'
 
-+ Trim to Current Layer
+> name='create_quick_clipping_group'
 
->trim_to_image
++ tooltip='Group selected layers and add a layer with clipped alpha channel (Ctrl+Shift+G)'
 
-+ Trim to Image Size
+> name='create_quick_group'
 
->layer_style
++ tooltip='Create a group layer containing selected layers (Ctrl+G)'
 
-+ Layer Style
+> name='create_snapshot'
 
->copy_layer_style
++ tooltip='Create Snapshot'
 
-+ Copy Layer Style from the Current Node
+> name='create_template'
 
->paste_layer_style
++ tooltip='Create Template From Image'
 
-+ Paste Layer Style into the Current Node
+> name='cut_columns_to_clipboard'
 
->mirrorNodeX
++ tooltip='Cut columns to clipboard'
 
-+ Mirror Layer Horizontally
+> name='cut_frames'
 
->mirrorNodeY
++ tooltip='Cut frames to clipboard'
 
-+ Mirror Layer Vertically
+> name='cut_layer_clipboard'
 
->mirrorAllNodesX
++ tooltip='Cut layer to clipboard'
 
-+ Mirror All Layers Horizontally
+> name='cut_selection_to_new_layer'
 
->mirrorAllNodesY
++ tooltip='Cut Selection to New Layer (Ctrl+Shift+J)'
 
-+ Mirror All Layers Vertically
+> name='cut_sharp'
 
->activateNextLayer
++ tooltip='Cut (sharp)'
 
-+ Activate next layer (PgUp)
+> name='dbexplorer'
 
->activateNextSiblingLayer
++ tooltip='Resources Cache Database'
 
-+ Activate next sibling layer
+> name='decrease_brush_size'
 
->activatePreviousLayer
++ tooltip='Decrease Brush Size (Shift+F)'
 
-+ Activate previous layer (PgDown)
+> name='decrease_fade'
 
->activatePreviousSiblingLayer
++ tooltip='Decrease brush Fade'
 
-+ Activate previous sibling layer
+> name='decrease_flow'
 
->switchToPreviouslyActiveNode
++ tooltip='Decrease brush Flow'
 
-+ Activate previously selected layer (;)
+> name='decrease_opacity'
 
->save_node_as_image
++ tooltip='Decrease brush Opacity (Shift+E)'
 
-+ Save Layer/Mask
+> name='decrease_scatter'
 
->save_vector_node_to_svg
++ tooltip='Decrease brush Scatter strength'
 
-+ Save Vector Layer as SVG
+> name='deselect'
 
->duplicatelayer
++ tooltip='Deselect (Ctrl+D)'
 
-+ Duplicate Layer or Mask (Ctrl+J)
+> name='disable_pressure'
 
->copy_layer_clipboard
++ tooltip='Use Pen Pressure'
 
-+ Copy layer to clipboard
+> name='document_tools'
 
->cut_layer_clipboard
++ tooltip='Plugin to manipulate properties of selected documents.'
 
-+ Cut layer to clipboard
+> name='drop_frames'
 
->paste_layer_from_clipboard
++ tooltip='Drop Frames, enable to preserve playback timing.'
 
-+ Paste layer from clipboard
+> name='dual'
 
->create_quick_group
++ tooltip='Colour'
 
-+ Create a group layer containing selected layers (Ctrl+G)
+> name='duplicatelayer'
 
->create_quick_clipping_group
++ tooltip='Duplicate Layer or Mask (Ctrl+J)'
 
-+ Group selected layers and add a layer with clipped alpha channel (Ctrl+Shift+G)
+> name='edge_filters'
 
->quick_ungroup
++ tooltip='Edge Detection'
 
-+ Remove grouping of the layers or remove one layer out of the group (Ctrl+Alt+G)
+> name='editToolBar'
 
->select_all_layers
++ tooltip='Hide Edit Toolbar'
 
-+ Select all layers
+> name='edit_copy'
 
->select_visible_layers
++ tooltip='Copy selection to clipboard (Ctrl+C)'
 
-+ Select all visible layers
+> name='edit_cut'
 
->select_locked_layers
++ tooltip='Cut selection to clipboard (Ctrl+X)'
 
-+ Select all locked layers
+> name='edit_paste'
 
->select_invisible_layers
++ tooltip='Paste clipboard content (Ctrl+V)'
 
-+ Select all invisible layers
+> name='edit_redo'
 
->select_unlocked_layers
++ tooltip='Redo last undone action (Ctrl+Shift+Z)'
 
-+ Select all unlocked layers
+> name='edit_selection'
 
->new_from_visible
++ tooltip='Edit Selection'
 
-+ New layer from visible
+> name='edit_undo'
 
->pin_to_timeline
++ tooltip='Undo last action (Ctrl+Z)'
 
-+ If ticked, layer becomes pinned to the timeline, making it visible even when inactive.
+> name='emboss_filters'
 
->add_new_paint_layer
++ tooltip='Emboss'
 
-+ Add a new Paint Layer (Ins)
+> name='enhance_filters'
 
->add_new_group_layer
++ tooltip='Enhance'
 
-+ Add a new Group Layer
+> name='erase_action'
 
->add_new_clone_layer
++ tooltip='Set eraser mode (E)'
 
-+ Add a new Clone Layer
+> name='eraser_preset_action'
 
->add_new_shape_layer
++ tooltip='Toggle eraser preset'
 
-+ Add a new Vector Layer (Shift+Ins)
+> name='execute_script_1'
 
->add_new_adjustment_layer
++ tooltip=' (Ctrl+Shift+1)'
 
-+ Add a new Filter Layer
+> name='execute_script_10'
 
->add_new_fill_layer
++ tooltip=' (Ctrl+Shift+0)'
 
-+ Add a new Fill Layer
+> name='execute_script_2'
 
->add_new_file_layer
++ tooltip=' (Ctrl+Shift+2)'
 
-+ Add a new File Layer
+> name='execute_script_3'
 
->add_new_transparency_mask
++ tooltip=' (Ctrl+Shift+3)'
 
-+ Add a new Transparency Mask
+> name='execute_script_4'
 
->add_new_filter_mask
++ tooltip=' (Ctrl+Shift+4)'
 
-+ Add a new Filter Mask
+> name='execute_script_5'
 
->add_new_colorize_mask
++ tooltip=' (Ctrl+Shift+5)'
 
-+ Add a new Colourise Mask
+> name='execute_script_6'
 
->add_new_transform_mask
++ tooltip=' (Ctrl+Shift+6)'
 
-+ Add a new Transform Mask
+> name='execute_script_7'
 
->add_new_selection_mask
++ tooltip=' (Ctrl+Shift+7)'
 
-+ Add a new Local Selection
+> name='execute_script_8'
 
->convert_to_paint_layer
++ tooltip=' (Ctrl+Shift+8)'
 
-+ to Paint Layer
+> name='execute_script_9'
 
->convert_to_selection_mask
++ tooltip=' (Ctrl+Shift+9)'
 
-+ to Selection Mask
+> name='expanding_spacer_0'
 
->convert_to_filter_mask
++ tooltip='Expanding Spacer'
 
-+ to Filter Mask
+> name='expanding_spacer_1'
 
->convert_to_transparency_mask
++ tooltip='Expanding Spacer'
 
-+ to Transparency Mask
+> name='export_layers'
 
->convert_to_animated
++ tooltip='Plugin to export layers from a document.'
 
-+ Convert layer into animation frames
+> name='featherselection'
 
->convert_to_file_layer
++ tooltip='Feather Selection (Shift+F6)'
 
-+ Saves out the layers into a new image and then references that image.
+> name='file_close'
 
->isolate_active_layer
++ tooltip='Close (Ctrl+W)'
 
-+ Isolate Active Layer
+> name='file_close_all'
 
->isolate_active_group
++ tooltip='Close All (Ctrl+Shift+W)'
 
-+ Isolate Active Group
+> name='file_documentinfo'
 
->toggle_layer_visibility
++ tooltip='Document Information'
 
-+ Toggle layer visibility
+> name='file_export_advanced'
 
->toggle_layer_lock
++ tooltip='Advanced Export'
 
-+ Toggle layer lock
+> name='file_export_file'
 
->toggle_layer_inherit_alpha
++ tooltip='Export'
 
-+ Toggle layer alpha inheritance
+> name='file_import_animation'
 
->toggle_layer_alpha_lock
++ tooltip='Import animation frames'
 
-+ Toggle layer alpha
+> name='file_import_file'
 
->split_alpha_into_mask
++ tooltip='Open existing Document as Untitled Document'
 
-+ Alpha into Mask
+> name='file_import_video_animation'
 
->split_alpha_write
++ tooltip='Import video animation'
 
-+ Write as Alpha
+> name='file_new'
 
->split_alpha_save_merged
++ tooltip='Create new document (Ctrl+N)'
 
-+ Save Merged
+> name='file_open'
 
->import_layer_from_file
++ tooltip='Open an existing document (Ctrl+O)'
 
-+ Import Layer
+> name='file_open_recent'
 
->image_properties
++ tooltip='Open a document which was recently opened'
 
-+ Properties
+> name='file_quit'
 
->import_layer_as_paint_layer
++ tooltip='Quit application (Ctrl+Q)'
 
-+ as Paint Layer
+> name='file_save'
 
->import_layer_as_transparency_mask
++ tooltip='Save'
 
-+ as Transparency Mask
+> name='file_save_as'
 
->import_layer_as_filter_mask
++ tooltip='Save document under a new name (Ctrl+Shift+S)'
 
-+ as Filter Mask
+> name='file_sessions'
 
->import_layer_as_selection_mask
++ tooltip='Open session manager'
 
-+ as Selection Mask
+> name='fill_selection_background_color'
 
->image_color
++ tooltip='Fill with Background Colour (Backspace)'
 
-+ Change the background colour of the image
+> name='fill_selection_background_color_opacity'
 
->view_grid
++ tooltip='Fill with Background Colour (Opacity) (Ctrl+Backspace)'
 
-+ Show Grid (Ctrl+Shift+')
+> name='fill_selection_foreground_color'
 
->view_snap_to_grid
++ tooltip='Fill with Foreground Colour (Shift+Backspace)'
 
-+ Snap To Grid (Ctrl+Shift+;)
+> name='fill_selection_foreground_color_opacity'
 
->view_toggle_painting_assistants
++ tooltip='Fill with Foreground Colour (Opacity) (Ctrl+Shift+Backspace)'
 
-+ Show Painting Assistants
+> name='fill_selection_pattern'
 
->view_toggle_assistant_previews
++ tooltip='Fill with Pattern'
 
-+ Show Assistant Previews (Ctrl+Alt+Num+0)
+> name='fill_selection_pattern_opacity'
 
->view_toggle_reference_images
++ tooltip='Fill with Pattern (Opacity)'
 
-+ Show Reference Images
+> name='filter_apply_again'
 
->make_brush_color_lighter
++ tooltip='Apply Filter Again (Ctrl+F)'
 
-+ Make brush colour lighter (L)
+> name='filter_apply_reprompt'
 
->make_brush_color_darker
++ tooltip='Reapply Last Used Filter with Prompt for Configuration'
 
-+ Make brush colour darker (K)
+> name='filter_manager'
 
->make_brush_color_saturated
++ tooltip='Plugin to filters management.'
 
-+ Make brush colour more saturated
+> name='first_frame'
 
->make_brush_color_desaturated
++ tooltip='First Frame'
 
-+ Make brush colour more desaturated
+> name='flatten_image'
 
->shift_brush_color_clockwise
++ tooltip='Flatten image (Ctrl+Shift+E)'
 
-+ Shift brush colour hue clockwise
+> name='flatten_layer'
 
->shift_brush_color_counter_clockwise
++ tooltip='Flatten Layer'
 
-+ Shift brush colour hue counter-clockwise
+> name='fullscreen'
 
->make_brush_color_redder
++ tooltip='Display the window in full screen (Ctrl+Shift+F)'
 
-+ Make brush colour more red
+> name='gamutCheck'
 
->make_brush_color_greener
++ tooltip='Turns on warnings for colours out of proofed gamut, needs soft proofing to be turned on. (Ctrl+Shift+Y)'
 
-+ Make brush colour more green
+> name='gradients'
 
->make_brush_color_bluer
++ tooltip='Gradients'
 
-+ Make brush colour more blue
+> name='growselection'
 
->make_brush_color_yellower
++ tooltip='Grow Selection'
 
-+ Make brush colour more yellow
+> name='help_about_app'
 
->increase_opacity
++ tooltip='About Krita'
 
-+ Increase brush Opacity (Shift+D)
+> name='help_about_kde'
 
->decrease_opacity
++ tooltip='About KDE'
 
-+ Decrease brush Opacity (Shift+E)
+> name='help_contents'
 
->increase_flow
++ tooltip='Krita Handbook (F1)'
 
-+ Increase brush Flow
+> name='help_report_bug'
 
->decrease_flow
++ tooltip='Report Bug'
 
-+ Decrease brush Flow
+> name='hmirror_action'
 
->increase_fade
++ tooltip='Horizontal Mirror Tool'
 
-+ Increase brush Fade
+> name='image_color'
 
->decrease_fade
++ tooltip='Change the background colour of the image'
 
-+ Decrease brush Fade
+> name='image_properties'
 
->increase_scatter
++ tooltip='Properties'
 
-+ Increase brush Scatter strength
+> name='imagecolorspaceconversion'
 
->decrease_scatter
++ tooltip='Convert Image Colour Space'
 
-+ Decrease brush Scatter strength
+> name='imagesize'
 
->mirror_canvas
++ tooltip='Scale Image To New Size (Ctrl+Alt+I)'
 
-+ Mirror View (M)
+> name='imagesplit'
 
->mirror_canvas_around_cursor
++ tooltip='Image Split'
 
-+ Mirror View Around Cursor (Alt+M)
+> name='import_layer_as_filter_mask'
 
->mirror_canvas_around_canvas
++ tooltip='as Filter Mask'
 
-+ Mirror View Around Canvas
+> name='import_layer_as_paint_layer'
 
->patterns
++ tooltip='as Paint Layer'
 
-+ Patterns
+> name='import_layer_as_selection_mask'
 
->gradients
++ tooltip='as Selection Mask'
 
-+ Gradients
+> name='import_layer_as_transparency_mask'
 
->dual
++ tooltip='as Transparency Mask'
 
-+ Colour
+> name='import_layer_from_file'
 
->erase_action
++ tooltip='Import Layer'
 
-+ Set eraser mode (E)
+> name='increase_brush_size'
 
->eraser_preset_action
++ tooltip='Increase Brush Size (Shift+R)'
 
-+ Toggle eraser preset
+> name='increase_fade'
 
->reload_preset_action
++ tooltip='Increase brush Fade'
 
-+ Reload Original Preset
+> name='increase_flow'
 
->preserve_alpha
++ tooltip='Increase brush Flow'
 
-+ Preserve Alpha
+> name='increase_opacity'
 
->mirrorX-hideDecorations
++ tooltip='Increase brush Opacity (Shift+D)'
 
-+ Hide Mirror X Line
+> name='increase_scatter'
 
->mirrorX-lock
++ tooltip='Increase brush Scatter strength'
 
-+ Lock X Line
+> name='insert_column_left'
 
->mirrorX-moveToCenter
++ tooltip='Insert column to the left of selection, moving the tail of animation to the right'
 
-+ Move to Canvas Centre X
+> name='insert_column_right'
 
->mirrorY-hideDecorations
++ tooltip='Insert column to the right of selection, moving the tail of animation to the right'
 
-+ Hide Mirror Y Line
+> name='insert_hold_column'
 
->mirrorY-lock
++ tooltip='Insert a hold column into the frame at the current position'
 
-+ Lock Y Line
+> name='insert_hold_frame'
 
->mirrorY-moveToCenter
++ tooltip='Insert a hold frame after every keyframe'
 
-+ Move to Canvas Centre Y
+> name='insert_keyframe_left'
 
->hmirror_action
++ tooltip='Insert keyframes to the left of selection, moving the tail of animation to the right.'
 
-+ Horizontal Mirror Tool
+> name='insert_keyframe_right'
 
->vmirror_action
++ tooltip='Insert keyframes to the right of selection, moving the tail of animation to the right.'
 
-+ Vertical Mirror Tool
+> name='insert_multiple_columns'
 
->Next Blending Mode
++ tooltip='Insert several columns based on user parameters.'
 
-+ Next Blending Mode (Alt+Shift++)
+> name='insert_multiple_hold_columns'
 
->Previous Blending Mode
++ tooltip='Insert N hold columns into the frame at the current position'
 
-+ Previous Blending Mode (Alt+Shift+-)
+> name='insert_multiple_hold_frames'
 
->Select Normal Blending Mode
++ tooltip='Insert N hold frames after every keyframe'
 
-+ Select Normal Blending Mode (Alt+Shift+N)
+> name='insert_multiple_keyframes'
 
->Select Dissolve Blending Mode
++ tooltip='Insert several keyframes based on user parameters.'
 
-+ Select Dissolve Blending Mode (Alt+Shift+I)
+> name='interpolation_bezier'
 
->Select Behind Blending Mode
++ tooltip='Bezier curve interpolation.'
 
-+ Select Behind Blending Mode (Alt+Shift+Q)
+> name='interpolation_constant'
 
->Select Clear Blending Mode
++ tooltip='Hold constant value. No interpolation.'
 
-+ Select Clear Blending Mode (Alt+Shift+R)
+> name='interpolation_linear'
 
->Select Darken Blending Mode
++ tooltip='Linear interpolation.'
 
-+ Select Darken Blending Mode (Alt+Shift+K)
+> name='invert_selection'
 
->Select Multiply Blending Mode
++ tooltip='Invert current selection (Ctrl+Shift+I)'
 
-+ Select Multiply Blending Mode (Alt+Shift+M)
+> name='isolate_active_group'
 
->Select Color Burn Blending Mode
++ tooltip='Isolate Active Group'
 
-+ Select Colour Burn Blending Mode (Alt+Shift+B)
+> name='isolate_active_layer'
 
->Select Linear Burn Blending Mode
++ tooltip='Isolate Active Layer'
 
-+ Select Linear Burn Blending Mode (Alt+Shift+A)
+> name='krita_filter_asc-cdl'
 
->Select Lighten Blending Mode
++ tooltip='Slope, Offset, Power Filter'
 
-+ Select Lighten Blending Mode (Alt+Shift+G)
+> name='krita_filter_autocontrast'
 
->Select Screen Blending Mode
++ tooltip='Auto Contrast'
 
-+ Select Screen Blending Mode (Alt+Shift+S)
+> name='krita_filter_blur'
 
->Select Color Dodge Blending Mode
++ tooltip='Blur'
 
-+ Select Colour Dodge Blending Mode (Alt+Shift+D)
+> name='krita_filter_burn'
 
->Select Linear Dodge Blending Mode
++ tooltip='Burn'
 
-+ Select Linear Dodge Blending Mode (Alt+Shift+W)
+> name='krita_filter_colorbalance'
 
->Select Overlay Blending Mode
++ tooltip='Colour Balance (Ctrl+B)'
 
-+ Select Overlay Blending Mode (Alt+Shift+O)
+> name='krita_filter_colortoalpha'
 
->Select Hard Overlay Blending Mode
++ tooltip='Colour to Alpha'
 
-+ Select Hard Overlay Blending Mode (Alt+Shift+P)
+> name='krita_filter_colortransfer'
 
->Select Soft Light Blending Mode
++ tooltip='Colour Transfer'
 
-+ Select Soft Light Blending Mode (Alt+Shift+F)
+> name='krita_filter_crosschannel'
 
->Select Hard Light Blending Mode
++ tooltip='Cross-channel adjustment Filter'
 
-+ Select Hard Light Blending Mode (Alt+Shift+H)
+> name='krita_filter_desaturate'
 
->Select Vivid Light Blending Mode
++ tooltip='Desaturate (Ctrl+Shift+U)'
 
-+ Select Vivid Light Blending Mode (Alt+Shift+V)
+> name='krita_filter_dodge'
 
->Select Linear Light Blending Mode
++ tooltip='Dodge'
 
-+ Select Linear Light Blending Mode (Alt+Shift+J)
+> name='krita_filter_edge detection'
 
->Select Pin Light Blending Mode
++ tooltip='Edge Detection'
 
-+ Select Pin Light Blending Mode (Alt+Shift+Z)
+> name='krita_filter_emboss'
 
->Select Hard Mix Blending Mode
++ tooltip='Emboss with Variable Depth'
 
-+ Select Hard Mix Blending Mode (Alt+Shift+L)
+> name='krita_filter_emboss all directions'
 
->Select Difference Blending Mode
++ tooltip='Emboss in All Directions'
 
-+ Select Difference Blending Mode (Alt+Shift+E)
+> name='krita_filter_emboss horizontal and vertical'
 
->Select Exclusion Blending Mode
++ tooltip='Emboss Horizontal & Vertical'
 
-+ Select Exclusion Blending Mode (Alt+Shift+X)
+> name='krita_filter_emboss horizontal only'
 
->Select Hue Blending Mode
++ tooltip='Emboss Horizontal Only'
 
-+ Select Hue Blending Mode (Alt+Shift+U)
+> name='krita_filter_emboss laplascian'
 
->Select Saturation Blending Mode
++ tooltip='Emboss (Laplacian)'
 
-+ Select Saturation Blending Mode (Alt+Shift+T)
+> name='krita_filter_emboss vertical only'
 
->Select Color Blending Mode
++ tooltip='Emboss Vertical Only'
 
-+ Select Colour Blending Mode (Alt+Shift+C)
+> name='krita_filter_gaussian blur'
 
->Select Luminosity Blending Mode
++ tooltip='Gaussian Blur'
 
-+ Select Luminosity Blending Mode (Alt+Shift+Y)
+> name='krita_filter_gaussianhighpass'
 
->composite_actions
++ tooltip='Gaussian High Pass Filter'
 
-+ Brush composite
+> name='krita_filter_gaussiannoisereducer'
 
->brushslider1
++ tooltip='Gaussian Noise Reduction'
 
-+ Brush option slider 1
+> name='krita_filter_gradientmap'
 
->brushslider2
++ tooltip='Gradient Map Filter'
 
-+ Brush option slider 2
+> name='krita_filter_halftone'
 
->brushslider3
++ tooltip='Halftone Filter'
 
-+ Brush option slider 3
+> name='krita_filter_height to normal'
 
->brushslider4
++ tooltip='Height to Normal Map Filter'
 
-+ Brush option slider 4
+> name='krita_filter_hsvadjustment'
 
->next_favorite_preset
++ tooltip='HSV Adjustment (Ctrl+U)'
 
-+ Next Favourite Preset (,)
+> name='krita_filter_indexcolors'
 
->previous_favorite_preset
++ tooltip='Index Colours'
 
-+ Previous Favourite Preset (.)
+> name='krita_filter_invert'
 
->previous_preset
++ tooltip='Invert (Ctrl+I)'
 
-+ Switch to Previous Preset (/)
+> name='krita_filter_lens blur'
 
->show_brush_presets
++ tooltip='Lens Blur'
 
-+ Show Brush Presets (F6)
+> name='krita_filter_levels'
 
->mirror_actions
++ tooltip='Levels (Ctrl+L)'
 
-+ Mirror
+> name='krita_filter_maximize'
 
->workspaces
++ tooltip='Maximise Channel'
 
-+ Workspaces
+> name='krita_filter_mean removal'
 
->show_brush_editor
++ tooltip='Mean Removal'
 
-+ Show Brush Editor (F5)
+> name='krita_filter_minimize'
 
->disable_pressure
++ tooltip='Minimise Channel'
 
-+ Use Pen Pressure
+> name='krita_filter_motion blur'
 
->paintops
++ tooltip='Motion Blur'
 
-+ Painter's Tools
+> name='krita_filter_noise'
 
->chooseForegroundColor
++ tooltip='Random Noise'
 
-+ Choose Foreground Colour
+> name='krita_filter_normalize'
 
->chooseBackgroundColor
++ tooltip='Normalise Filter'
 
-+ Choose Background Colour
+> name='krita_filter_oilpaint'
 
->imagesize
++ tooltip='Oilpaint'
 
-+ Scale Image To New Size (Ctrl+Alt+I)
+> name='krita_filter_palettize'
 
->canvassize
++ tooltip='Palettise Filter'
 
-+ Resize Canvas (Ctrl+Alt+C)
+> name='krita_filter_perchannel'
 
->layersize
++ tooltip='Colour Adjustment curves (Ctrl+M)'
 
-+ Scale Layer to new Size
+> name='krita_filter_phongbumpmap'
 
->scaleAllLayers
++ tooltip='Phong Bumpmap'
 
-+ Scale All Layers to new Size
+> name='krita_filter_pixelize'
 
->selectionscale
++ tooltip='Pixelise'
 
-+ Scale
+> name='krita_filter_posterize'
 
->buginfo
++ tooltip='Posterise'
 
-+ Show Krita log for bug reports.
+> name='krita_filter_raindrops'
 
->sysinfo
++ tooltip='Raindrops'
 
-+ Show system information for bug reports.
+> name='krita_filter_randompick'
 
->crashlog
++ tooltip='Random Pick'
 
-+ Show crash log for bug reports.
+> name='krita_filter_resettransparent'
 
->clones_array
++ tooltip='Reset Transparent'
 
-+ Clones Array
+> name='krita_filter_roundcorners'
 
->colorrange
++ tooltip='Round Corners'
 
-+ Select from Colour Range
+> name='krita_filter_sharpen'
 
->selectopaque
++ tooltip='Sharpen'
 
-+ Select Opaque
+> name='krita_filter_smalltiles'
 
->selectopaque_add
++ tooltip='Small Tiles'
 
-+ Select Opaque (Add)
+> name='krita_filter_threshold'
 
->selectopaque_subtract
++ tooltip='Threshold Filter'
 
-+ Select Opaque (Subtract)
+> name='krita_filter_unsharp'
 
->selectopaque_intersect
++ tooltip='Unsharp Mask'
 
-+ Select Opaque (Intersect)
+> name='krita_filter_wave'
 
->imagecolorspaceconversion
++ tooltip='Wave'
 
-+ Convert Image Colour Space
+> name='krita_filter_waveletnoisereducer'
 
->layercolorspaceconversion
++ tooltip='Wavelet Noise Reducer'
 
-+ Convert Layer Colour Space
+> name='last_frame'
 
->unifylayerscolorspace
++ tooltip='Last Frame'
 
-+ Convert all the layers into the image colour space (if they happen to have a different colour space)
+> name='layer_properties'
 
->dbexplorer
++ tooltip='Properties (F3)'
 
-+ Resources Cache Database
+> name='layer_style'
 
->imagesplit
++ tooltip='Layer Style'
 
-+ Image Split
+> name='layercolorspaceconversion'
 
->LayerGroupSwitcher/previous
++ tooltip='Convert Layer Colour Space'
 
-+ Move into previous group
+> name='layersize'
 
->LayerGroupSwitcher/next
++ tooltip='Scale Layer to new Size'
 
-+ Move into next group
+> name='layersplit'
 
->layersplit
++ tooltip='Split Layer'
 
-+ Split Layer
+> name='level_of_detail_mode'
 
->EditLayerMetaData
++ tooltip='Instant Preview Mode (Shift+L)'
 
-+ Edit metadata
+> name='mainToolBar'
 
->growselection
++ tooltip='Hide File Toolbar'
 
-+ Grow Selection
+> name='make_brush_color_bluer'
 
->shrinkselection
++ tooltip='Make brush colour more blue'
 
-+ Shrink Selection
+> name='make_brush_color_darker'
 
->borderselection
++ tooltip='Make brush colour darker (K)'
 
-+ Border Selection
+> name='make_brush_color_desaturated'
 
->featherselection
++ tooltip='Make brush colour more desaturated'
 
-+ Feather Selection (Shift+F6)
+> name='make_brush_color_greener'
 
->smoothselection
++ tooltip='Make brush colour more green'
 
-+ Smooth
+> name='make_brush_color_lighter'
 
->offsetimage
++ tooltip='Make brush colour lighter (L)'
 
-+ Offset Image
+> name='make_brush_color_redder'
 
->offsetlayer
++ tooltip='Make brush colour more red'
 
-+ Offset Layer
+> name='make_brush_color_saturated'
 
->QMic
++ tooltip='Make brush colour more saturated'
 
-+ Start G'Mic-Qt
+> name='make_brush_color_yellower'
 
->QMicAgain
++ tooltip='Make brush colour more yellow'
 
-+ Apply the last G'Mic-Qt action again
+> name='make_clones_unique'
 
->manage_bundles
++ tooltip='Convert clones to unique keyframe instances.'
 
-+ Manage Resource Libraries
+> name='manage_bundles'
 
->manage_resources
++ tooltip='Manage Resource Libraries'
 
-+ Manage Resources
+> name='manage_resources'
 
->rotateimage
++ tooltip='Manage Resources'
 
-+ Rotate Image
+> name='map_filters'
 
->rotateImageCW90
++ tooltip='Map'
 
-+ Rotate Image 90° to the Right
+> name='merge_layer'
 
->rotateImage180
++ tooltip='Merge with Layer Below (Ctrl+E)'
 
-+ Rotate Image 180°
+> name='mirrorAllNodesX'
 
->rotateImageCCW90
++ tooltip='Mirror All Layers Horizontally'
 
-+ Rotate Image 90° to the Left
+> name='mirrorAllNodesY'
 
->mirrorImageHorizontal
++ tooltip='Mirror All Layers Vertically'
 
-+ Mirror Image Horizontally (Ctrl+9)
+> name='mirrorImageHorizontal'
 
->mirrorImageVertical
++ tooltip='Mirror Image Horizontally (Ctrl+9)'
 
-+ Mirror Image Vertically
+> name='mirrorImageVertical'
 
->rotatelayer
++ tooltip='Mirror Image Vertically'
 
-+ Rotate Layer
+> name='mirrorNodeX'
 
->rotateLayer180
++ tooltip='Mirror Layer Horizontally'
 
-+ Rotate Layer 180°
+> name='mirrorNodeY'
 
->rotateLayerCW90
++ tooltip='Mirror Layer Vertically'
 
-+ Rotate Layer 90° to the Right
+> name='mirrorX-hideDecorations'
 
->rotateLayerCCW90
++ tooltip='Hide Mirror X Line'
 
-+ Rotate Layer 90° to the Left
+> name='mirrorX-lock'
 
->rotateAllLayers
++ tooltip='Lock X Line'
 
-+ Rotate All Layers
+> name='mirrorX-moveToCenter'
 
->rotateAllLayersCW90
++ tooltip='Move to Canvas Centre X'
 
-+ Rotate All Layers 90° to the Right
+> name='mirrorY-hideDecorations'
 
->rotateAllLayersCCW90
++ tooltip='Hide Mirror Y Line'
 
-+ Rotate All Layers 90° to the Left
+> name='mirrorY-lock'
 
->rotateAllLayers180
++ tooltip='Lock Y Line'
 
-+ Rotate All Layers 180°
+> name='mirrorY-moveToCenter'
 
->sample_screen_color
++ tooltip='Move to Canvas Centre Y'
 
-+ Sample a colour from the screen
+> name='mirror_actions'
 
->sample_screen_color_real_canvas
++ tooltip='Mirror'
 
-+ Sample a colour from the screen while sampling a real colour from the canvas if the cursor is over it
+> name='mirror_canvas'
 
->separate
++ tooltip='Mirror View (M)'
 
-+ Separate Image
+> name='mirror_canvas_around_canvas'
 
->shearimage
++ tooltip='Mirror View Around Canvas'
 
-+ Shear Image
+> name='mirror_canvas_around_cursor'
 
->shearlayer
++ tooltip='Mirror View Around Cursor (Alt+M)'
 
-+ Shear Layer
+> name='mirror_columns'
 
->shearAllLayers
++ tooltip="Mirror columns' position"
 
-+ Shear All Layers
+> name='mirror_frames'
 
->waveletdecompose
++ tooltip="Mirror frames' position"
 
-+ Wavelet Decompose
+> name='move_layer_down'
 
->KritaFill/KisToolFill
++ tooltip='Move Layer or Mask Down (Ctrl+PgDown)'
 
-+ Fill a contiguous area of colour with a colour, or fill a selection. (F)
+> name='move_layer_up'
 
->increase_brush_size
++ tooltip='Move Layer or Mask Up (Ctrl+PgUp)'
 
-+ Increase Brush Size (Shift+R)
+> name='movetool-move-down'
 
->decrease_brush_size
++ tooltip='Move down (Down)'
 
-+ Decrease Brush Size (Shift+F)
+> name='movetool-move-down-more'
 
->rotate_brush_tip_clockwise
++ tooltip='Move down more (Shift+Down)'
 
-+ Rotate brush tip clockwise
+> name='movetool-move-left'
 
->rotate_brush_tip_clockwise_precise
++ tooltip='Move left (Left)'
 
-+ Rotate brush tip clockwise (precise)
+> name='movetool-move-left-more'
 
->rotate_brush_tip_counter_clockwise
++ tooltip='Move left more (Shift+Left)'
 
-+ Rotate brush tip anticlockwise
+> name='movetool-move-right'
 
->rotate_brush_tip_counter_clockwise_precise
++ tooltip='Move right (Right)'
 
-+ Rotate brush tip anticlockwise (precise)
+> name='movetool-move-right-more'
 
->KarbonCalligraphyTool
++ tooltip='Move right more (Shift+Right)'
 
-+ Calligraphy
+> name='movetool-move-up'
 
->calligraphy_increase_width
++ tooltip='Move up (Up)'
 
-+ Calligraphy: increase width
+> name='movetool-move-up-more'
 
->calligraphy_decrease_width
++ tooltip='Move up more (Shift+Up)'
 
-+ Calligraphy: decrease width
+> name='movetool-show-coordinates'
 
->calligraphy_increase_angle
++ tooltip='Show absolute coordinates and offset while move action (Ctrl+Alt+Shift+C)'
 
-+ Calligraphy: increase angle
+> name='new_from_visible'
 
->calligraphy_decrease_angle
++ tooltip='New layer from visible'
 
-+ Calligraphy: decrease angle
+> name='next_favorite_preset'
 
->KritaSelected/KisToolColorSampler
++ tooltip='Next Favourite Preset (,)'
 
-+ Sample a colour from the image or current layer (P)
+> name='next_frame'
 
->KisToolSelectPolygonal
++ tooltip='Change time to next frame'
 
-+ Polygonal Selection Tool
+> name='next_keyframe'
 
->selection_tool_mode_add
++ tooltip='Change time to next keyframe'
 
-+ Selection Mode: Add
+> name='next_matching_keyframe'
 
->selection_tool_mode_replace
++ tooltip='Change time to next keyframe of the same colour'
 
-+ Selection Mode: Replace
+> name='next_unfiltered_keyframe'
 
->selection_tool_mode_subtract
++ tooltip='Change time to next keyframe that has visible onion skin'
 
-+ Selection Mode: Subtract
+> name='object_align_horizontal_center'
 
->selection_tool_mode_intersect
++ tooltip='Horizontally Centre'
 
-+ Selection Mode: Intersect
+> name='object_align_horizontal_left'
 
->undo_polygon_selection
++ tooltip='Align Left'
 
-+ Undo Polygon Selection Points (Shift+Z)
+> name='object_align_horizontal_right'
 
->KisToolPencil
++ tooltip='Align Right'
 
-+ Freehand Path Tool
+> name='object_align_vertical_bottom'
 
->KisToolTransform
++ tooltip='Align Bottom'
 
-+ Transform a layer or a selection (Ctrl+T)
+> name='object_align_vertical_center'
 
->movetool-move-up
++ tooltip='Vertically Centre'
 
-+ Move up (Up)
+> name='object_align_vertical_top'
 
->movetool-move-down
++ tooltip='Align Top'
 
-+ Move down (Down)
+> name='object_distribute_horizontal_center'
 
->movetool-move-left
++ tooltip='Distribute centres equidistantly horizontally'
 
-+ Move left (Left)
+> name='object_distribute_horizontal_gaps'
 
->movetool-move-right
++ tooltip='Make horizontal gaps between objects equal'
 
-+ Move right (Right)
+> name='object_distribute_horizontal_left'
 
->movetool-move-up-more
++ tooltip='Distribute left edges equidistantly'
 
-+ Move up more (Shift+Up)
+> name='object_distribute_horizontal_right'
 
->movetool-move-down-more
++ tooltip='Distribute right edges equidistantly'
 
-+ Move down more (Shift+Down)
+> name='object_distribute_vertical_bottom'
 
->movetool-move-left-more
++ tooltip='Distribute bottom edges equidistantly'
 
-+ Move left more (Shift+Left)
+> name='object_distribute_vertical_center'
 
->movetool-move-right-more
++ tooltip='Distribute centres equidistantly vertically'
 
-+ Move right more (Shift+Right)
+> name='object_distribute_vertical_gaps'
 
->KisToolSelectElliptical
++ tooltip='Make vertical gaps between objects equal'
 
-+ Elliptical Selection Tool (J)
+> name='object_distribute_vertical_top'
 
->KritaShape/KisToolRectangle
++ tooltip='Distribute top edges equidistantly'
 
-+ Rectangle Tool (Shift+R)
+> name='object_group'
 
->ToolReferenceImages
++ tooltip='Group'
 
-+ Reference Images Tool
+> name='object_intersect'
 
->object_order_front
++ tooltip='Create boolean intersection of multiple objects'
 
-+ Bring to Front (Ctrl+Shift+])
+> name='object_order_back'
 
->object_order_raise
++ tooltip='Send to Back (Ctrl+Shift+[)'
 
-+ Raise (Ctrl+Alt+])
+> name='object_order_front'
 
->object_order_lower
++ tooltip='Bring to Front (Ctrl+Shift+])'
 
-+ Lower (Ctrl+Alt+[)
+> name='object_order_lower'
 
->object_order_back
++ tooltip='Lower (Ctrl+Alt+[)'
 
-+ Send to Back (Ctrl+Shift+[)
+> name='object_order_raise'
 
->object_transform_rotate_90_cw
++ tooltip='Raise (Ctrl+Alt+])'
 
-+ Rotate object 90° clockwise
+> name='object_split'
 
->object_transform_rotate_90_ccw
++ tooltip='Split objects with multiple sub paths into multiple objects'
 
-+ Rotate object 90° anticlockwise
+> name='object_subtract'
 
->object_transform_rotate_180
++ tooltip='Subtract multiple objects from the first selected one'
 
-+ Rotate object 180°
+> name='object_transform_mirror_horizontally'
 
->object_transform_mirror_horizontally
++ tooltip='Mirror object horizontally'
 
-+ Mirror object horizontally
+> name='object_transform_mirror_vertically'
 
->object_transform_mirror_vertically
++ tooltip='Mirror object vertically'
 
-+ Mirror object vertically
+> name='object_transform_reset'
 
->object_transform_reset
++ tooltip='Reset object transformations'
 
-+ Reset object transformations
+> name='object_transform_rotate_180'
 
->KisToolSelectContiguous
++ tooltip='Rotate object 180°'
 
-+ Contiguous Selection Tool
+> name='object_transform_rotate_90_ccw'
 
->KisToolSelectSimilar
++ tooltip='Rotate object 90° anticlockwise'
 
-+ Similar Colour Selection Tool
+> name='object_transform_rotate_90_cw'
 
->KisToolSelectMagnetic
++ tooltip='Rotate object 90° clockwise'
 
-+ Magnetic Curve Selection Tool
+> name='object_ungroup'
 
->KisToolPolyline
++ tooltip='Ungroup'
 
-+ Polyline Tool. Shift-mouseclick ends the polyline.
+> name='object_unite'
 
->KisToolEncloseAndFill
++ tooltip='Create boolean union of multiple objects'
 
-+ Enclose and Fill Tool
+> name='offsetimage'
 
->KritaFill/KisToolGradient
++ tooltip='Offset Image'
 
-+ Draw a gradient. (G)
+> name='offsetlayer'
 
->KritaShape/KisToolMeasure
++ tooltip='Offset Layer'
 
-+ Measure the distance between two points
+> name='open_resources_directory'
 
->KritaShape/KisToolBrush
++ tooltip='Opens a file browser at the location Krita saves resources such as brushes to.'
 
-+ Freehand Brush Tool (B)
+> name='options_configure'
 
->set_no_brush_smoothing
++ tooltip='Configure Krita'
 
-+ Brush Smoothing: Disabled
+> name='options_configure_toolbars'
 
->set_simple_brush_smoothing
++ tooltip='Configure Toolbars'
 
-+ Brush Smoothing: Basic
+> name='other_filters'
 
->set_weighted_brush_smoothing
++ tooltip='Other'
 
-+ Brush Smoothing: Weighted
+> name='paintops'
 
->set_stabilizer_brush_smoothing
++ tooltip="Painter's Tools"
 
-+ Brush Smoothing: Stabiliser
+> name='paste_as_reference'
 
->toggle_assistant
++ tooltip='Paste as Reference Image (Ctrl+Shift+R)'
 
-+ Toggle Snap to Assistants (Ctrl+Shift+L)
+> name='paste_at'
 
->KritaTransform/KisToolMove
++ tooltip='Paste at cursor (Ctrl+Alt+V)'
 
-+ Move a layer (T)
+> name='paste_columns_from_clipboard'
 
->movetool-show-coordinates
++ tooltip='Paste columns from clipboard'
 
-+ Show absolute coordinates and offset while move action (Ctrl+Alt+Shift+C)
+> name='paste_frames'
 
->KritaShape/KisToolSmartPatch
++ tooltip='Paste frames from clipboard'
 
-+ Smart Patch Tool
+> name='paste_into'
 
->ZoomTool
++ tooltip='Paste into Active Layer'
 
-+ Zoom Tool
+> name='paste_layer_from_clipboard'
 
->InteractionTool
++ tooltip='Paste layer from clipboard'
 
-+ Select Shapes Tool
+> name='paste_layer_style'
 
->object_align_horizontal_left
++ tooltip='Paste Layer Style into the Current Node'
 
-+ Align Left
+> name='paste_new'
 
->object_align_horizontal_center
++ tooltip='Paste into New Image (Ctrl+Shift+N)'
 
-+ Horizontally Centre
+> name='paste_shape_style'
 
->object_align_horizontal_right
++ tooltip='Paste Shape Style'
 
-+ Align Right
+> name='path-break-at-selection'
 
->object_align_vertical_top
++ tooltip=''
 
-+ Align Top
+> name='path-break-point'
 
->object_align_vertical_center
++ tooltip='Break at point'
 
-+ Vertically Centre
+> name='path-break-segment'
 
->object_align_vertical_bottom
++ tooltip='Break at segment'
 
-+ Align Bottom
+> name='path-break-selection'
 
->object_distribute_horizontal_left
++ tooltip='Break at selection (Ctrl+B)'
 
-+ Distribute left edges equidistantly
+> name='pathpoint-corner'
 
->object_distribute_horizontal_center
++ tooltip='Corner point'
 
-+ Distribute centres equidistantly horizontally
+> name='pathpoint-curve'
 
->object_distribute_horizontal_right
++ tooltip='Make curve point'
 
-+ Distribute right edges equidistantly
+> name='pathpoint-insert'
 
->object_distribute_horizontal_gaps
++ tooltip='Insert point (Ins)'
 
-+ Make horizontal gaps between objects equal
+> name='pathpoint-join'
 
->object_distribute_vertical_top
++ tooltip='Join with segment (J)'
 
-+ Distribute top edges equidistantly
+> name='pathpoint-line'
 
->object_distribute_vertical_center
++ tooltip='Make line point'
 
-+ Distribute centres equidistantly vertically
+> name='pathpoint-merge'
 
->object_distribute_vertical_bottom
++ tooltip='Merge points'
 
-+ Distribute bottom edges equidistantly
+> name='pathpoint-remove'
 
->object_distribute_vertical_gaps
++ tooltip='Remove point (Backspace)'
 
-+ Make vertical gaps between objects equal
+> name='pathpoint-smooth'
 
->object_group
++ tooltip='Smooth point'
 
-+ Group
+> name='pathpoint-symmetric'
 
->object_ungroup
++ tooltip='Symmetric Point'
 
-+ Ungroup
+> name='pathsegment-curve'
 
->object_unite
++ tooltip='Segment to Curve (Shift+C)'
 
-+ Create boolean union of multiple objects
+> name='pathsegment-line'
 
->object_intersect
++ tooltip='Segment to Line (F)'
 
-+ Create boolean intersection of multiple objects
+> name='patterns'
 
->object_subtract
++ tooltip='Patterns'
 
-+ Subtract multiple objects from the first selected one
+> name='pin_to_timeline'
 
->object_split
++ tooltip='If ticked, layer becomes pinned to the timeline, making it visible even when inactive.'
 
-+ Split objects with multiple sub paths into multiple objects
+> name='plugin_importer_file'
 
->KisToolPath
++ tooltip='Import Python Plugin from File'
 
-+ Bezier Curve Tool. Shift-mouseclick or double-click ends the curve.
+> name='plugin_importer_web'
 
->KisAssistantTool
++ tooltip='Import Python Plugin from Web'
 
-+ Assistant Tool (Ctrl+Alt+Num+2)
+> name='preserve_alpha'
 
->PanTool
++ tooltip='Preserve Alpha'
 
-+ Pan Tool
+> name='previous_favorite_preset'
 
->KisToolSelectPath
++ tooltip='Previous Favourite Preset (.)'
 
-+ Bezier Curve Selection Tool
+> name='previous_frame'
 
->PathTool
++ tooltip='Change time to previous frame'
 
-+ Edit Shapes Tool
+> name='previous_keyframe'
 
->pathpoint-corner
++ tooltip='Change time to previous keyframe'
 
-+ Corner point
+> name='previous_matching_keyframe'
 
->pathpoint-smooth
++ tooltip='Change time to previous keyframe of the same colour'
 
-+ Smooth point
+> name='previous_preset'
 
->pathpoint-symmetric
++ tooltip='Switch to Previous Preset (/)'
 
-+ Symmetric Point
+> name='previous_unfiltered_keyframe'
 
->pathpoint-curve
++ tooltip='Change time to previous keyframe that has visible onion skin'
 
-+ Make curve point
+> name='python_scripter'
 
->pathpoint-line
++ tooltip='Scripter'
 
-+ Make line point
+> name='quick_ungroup'
 
->pathsegment-line
++ tooltip='Remove grouping of the layers or remove one layer out of the group (Ctrl+Alt+G)'
 
-+ Segment to Line (F)
+> name='recorder_export'
 
->pathsegment-curve
++ tooltip='Export Timelapse...'
 
-+ Segment to Curve (Shift+C)
+> name='recorder_record_toggle'
 
->pathpoint-insert
++ tooltip='Record Timelapse'
 
-+ Insert point (Ins)
+> name='reload_preset_action'
 
->pathpoint-remove
++ tooltip='Reload Original Preset'
 
-+ Remove point (Backspace)
+> name='remove_columns'
 
->path-break-at-selection
++ tooltip='Remove columns without moving anything around'
 
-+
+> name='remove_columns_and_pull'
 
->path-break-point
++ tooltip='Remove columns moving the tail of animation to the left'
 
-+ Break at point
+> name='remove_frames'
 
->path-break-segment
++ tooltip='Remove keyframes without moving anything around'
 
-+ Break at segment
+> name='remove_frames_and_pull'
 
->path-break-selection
++ tooltip='Remove keyframes moving the tail of animation to the left'
 
-+ Break at selection (Ctrl+B)
+> name='remove_hold_column'
 
->pathpoint-join
++ tooltip='Remove a hold column from the frame at the current position'
 
-+ Join with segment (J)
+> name='remove_hold_frame'
 
->pathpoint-merge
++ tooltip='Remove a hold frame after every keyframe'
 
-+ Merge points
+> name='remove_layer'
 
->convert-to-path
++ tooltip='Remove Layer (Shift+Del)'
 
-+ To Path (P)
+> name='remove_multiple_hold_columns'
 
->KritaShape/KisToolMultiBrush
++ tooltip='Remove N hold columns from the frame at the current position'
 
-+ Multibrush Tool (Q)
+> name='remove_multiple_hold_frames'
 
->KritaShape/KisToolLazyBrush
++ tooltip='Remove N hold frames after every keyframe'
 
-+ Colourise Mask Tool
+> name='remove_scalar_keyframe'
 
->KisToolSelectRectangular
++ tooltip='Removes the selected scalar keyframe'
 
-+ Rectangular Selection Tool (Ctrl+R)
+> name='remove_snapshot'
 
->KisToolCrop
++ tooltip='Remove Selected Snapshot'
 
-+ Crop the image to an area (C)
+> name='render_animation'
 
->KritaShape/KisToolLine
++ tooltip='Render Animation to GIF, Image Sequence or Video'
 
-+ Line Tool
+> name='render_animation_again'
 
->KritaShape/KisToolDyna
++ tooltip='Render Animation Again'
 
-+ Dynamic Brush Tool
+> name='reselect'
 
->KritaShape/KisToolEllipse
++ tooltip='Reselect (Ctrl+Shift+D)'
 
-+ Ellipse Tool (Shift+J)
+> name='reset_canvas_rotation'
 
->KisToolSelectOutline
++ tooltip='Reset Canvas Rotation'
 
-+ Freehand Selection Tool (S)
+> name='reset_configurations'
 
->KisToolPolygon
++ tooltip='Reset All Settings to Default'
 
-+ Polygon Tool. Shift-mouseclick ends the polygon.
+> name='reset_display'
 
->SvgTextTool
++ tooltip='Reset zoom, rotation, and mirroring to their default states.'
 
-+ Text Tool
+> name='reset_fg_bg'
 
->add_scalar_keyframes
++ tooltip='Set foreground and background colours to black and white (D)'
 
-+ Adds keyframe to control scalar property
+> name='resizeimagetolayer'
 
->remove_scalar_keyframe
++ tooltip='Trim to Current Layer'
 
-+ Removes the selected scalar keyframe
+> name='resizeimagetoselection'
 
->interpolation_constant
++ tooltip='Trim to Selection'
 
-+ Hold constant value. No interpolation.
+> name='rotateAllLayers'
 
->interpolation_linear
++ tooltip='Rotate All Layers'
 
-+ Linear interpolation.
+> name='rotateAllLayers180'
 
->interpolation_bezier
++ tooltip='Rotate All Layers 180°'
 
-+ Bezier curve interpolation.
+> name='rotateAllLayersCCW90'
 
->tangents_sharp
++ tooltip='Rotate All Layers 90° to the Left'
 
-+ Sharp interpolation tangents.
+> name='rotateAllLayersCW90'
 
->tangents_smooth
++ tooltip='Rotate All Layers 90° to the Right'
 
-+ Smooth interpolation tangents.
+> name='rotateImage180'
 
->zoom_to_fit_range
++ tooltip='Rotate Image 180°'
 
-+ Zoom view to fit channel range.
+> name='rotateImageCCW90'
 
->zoom_to_fit_curve
++ tooltip='Rotate Image 90° to the Left'
 
-+ Zoom view to fit curve.
+> name='rotateImageCW90'
 
->drop_frames
++ tooltip='Rotate Image 90° to the Right'
 
-+ Drop Frames, enable to preserve playback timing.
+> name='rotateLayer180'
 
->show-global-selection-mask
++ tooltip='Rotate Layer 180°'
 
-+ Shows global selection as a usual selection mask in <interface>Layers</interface> docker
+> name='rotateLayerCCW90'
 
->RenameCurrentLayer
++ tooltip='Rotate Layer 90° to the Left'
 
-+ Rename current layer (F2)
+> name='rotateLayerCW90'
 
->layer_properties
++ tooltip='Rotate Layer 90° to the Right'
 
-+ Properties (F3)
+> name='rotate_brush_tip_clockwise'
 
->remove_layer
++ tooltip='Rotate brush tip clockwise'
 
-+ Remove Layer (Shift+Del)
+> name='rotate_brush_tip_clockwise_precise'
 
->move_layer_up
++ tooltip='Rotate brush tip clockwise (precise)'
 
-+ Move Layer or Mask Up (Ctrl+PgUp)
+> name='rotate_brush_tip_counter_clockwise'
 
->move_layer_down
++ tooltip='Rotate brush tip anticlockwise'
 
-+ Move Layer or Mask Down (Ctrl+PgDown)
+> name='rotate_brush_tip_counter_clockwise_precise'
 
->set-copy-from
++ tooltip='Rotate brush tip anticlockwise (precise)'
 
-+ Set the source for the selected clone layer(s).
+> name='rotate_canvas_left'
 
->toggle_layer_soloing
++ tooltip='Rotate Canvas Left (Ctrl+[)'
 
-+ Toggle layer soloing, temporarily disabling visibility of all non-child layers.
+> name='rotate_canvas_right'
 
->toggle_onion_skin
++ tooltip='Rotate Canvas Right (Ctrl+])'
 
-+ Toggle onion skin
+> name='rotateimage'
 
->create_snapshot
++ tooltip='Rotate Image'
 
-+ Create Snapshot
+> name='rotatelayer'
 
->switchto_snapshot
++ tooltip='Rotate Layer'
 
-+ Switch to selected snapshot
+> name='ruler_pixel_multiple2'
 
->remove_snapshot
++ tooltip='Use multiple of 2 for pixel scale'
 
-+ Remove Selected Snapshot
+> name='rulers_track_mouse'
 
->insert_column_left
++ tooltip='Rulers Track Pointer'
 
-+ Insert column to the left of selection, moving the tail of animation to the right
+> name='sample_screen_color'
 
->insert_column_right
++ tooltip='Sample a colour from the screen'
 
-+ Insert column to the right of selection, moving the tail of animation to the right
+> name='sample_screen_color_real_canvas'
 
->insert_multiple_columns
++ tooltip='Sample a colour from the screen while sampling a real colour from the canvas if the cursor is over it'
 
-+ Insert several columns based on user parameters.
+> name='save_groups_as_images'
 
->remove_columns_and_pull
++ tooltip='Save Group Layers'
 
-+ Remove columns moving the tail of animation to the left
+> name='save_incremental_backup'
 
->remove_columns
++ tooltip='Save Incremental Backup (F4)'
 
-+ Remove columns without moving anything around
+> name='save_incremental_version'
 
->insert_hold_column
++ tooltip='Save Incremental Version (Ctrl+Alt+S)'
 
-+ Insert a hold column into the frame at the current position
+> name='save_node_as_image'
 
->insert_multiple_hold_columns
++ tooltip='Save Layer/Mask'
 
-+ Insert N hold columns into the frame at the current position
+> name='save_vector_node_to_svg'
 
->remove_hold_column
++ tooltip='Save Vector Layer as SVG'
 
-+ Remove a hold column from the frame at the current position
+> name='scaleAllLayers'
 
->remove_multiple_hold_columns
++ tooltip='Scale All Layers to new Size'
 
-+ Remove N hold columns from the frame at the current position
+> name='select_all'
 
->mirror_columns
++ tooltip='Select All (Ctrl+A)'
 
-+ Mirror columns' position
+> name='select_all_layers'
 
->clear_animation_cache
++ tooltip='Select all layers'
 
-+ Clear entire animation cache. Useful for debugging.
+> name='select_invisible_layers'
 
->copy_columns_to_clipboard
++ tooltip='Select all invisible layers'
 
-+ Copy columns to clipboard
+> name='select_locked_layers'
 
->cut_columns_to_clipboard
++ tooltip='Select all locked layers'
 
-+ Cut columns to clipboard
+> name='select_unlocked_layers'
 
->paste_columns_from_clipboard
++ tooltip='Select all unlocked layers'
 
-+ Paste columns from clipboard
+> name='select_visible_layers'
 
->add_blank_frame
++ tooltip='Select all visible layers'
 
-+ Add blank frame
+> name='selection_tool_mode_add'
 
->add_duplicate_frame
++ tooltip='Selection Mode: Add'
 
-+ Add duplicate frame
+> name='selection_tool_mode_intersect'
 
->insert_keyframe_left
++ tooltip='Selection Mode: Intersect'
 
-+ Insert keyframes to the left of selection, moving the tail of animation to the right.
+> name='selection_tool_mode_replace'
 
->insert_keyframe_right
++ tooltip='Selection Mode: Replace'
 
-+ Insert keyframes to the right of selection, moving the tail of animation to the right.
+> name='selection_tool_mode_subtract'
 
->insert_multiple_keyframes
++ tooltip='Selection Mode: Subtract'
 
-+ Insert several keyframes based on user parameters.
+> name='selectionscale'
 
->remove_frames_and_pull
++ tooltip='Scale'
 
-+ Remove keyframes moving the tail of animation to the left
+> name='selectopaque'
 
->remove_frames
++ tooltip='Select Opaque'
 
-+ Remove keyframes without moving anything around
+> name='selectopaque_add'
 
->insert_hold_frame
++ tooltip='Select Opaque (Add)'
 
-+ Insert a hold frame after every keyframe
+> name='selectopaque_intersect'
 
->insert_multiple_hold_frames
++ tooltip='Select Opaque (Intersect)'
 
-+ Insert N hold frames after every keyframe
+> name='selectopaque_subtract'
 
->remove_hold_frame
++ tooltip='Select Opaque (Subtract)'
 
-+ Remove a hold frame after every keyframe
+> name='separate'
 
->remove_multiple_hold_frames
++ tooltip='Separate Image'
 
-+ Remove N hold frames after every keyframe
+> name='set-copy-from'
 
->mirror_frames
++ tooltip='Set the source for the selected clone layer(s).'
 
-+ Mirror frames' position
+> name='set_end_time'
 
->copy_frames
++ tooltip='Set End Time'
 
-+ Copy frames to clipboard
+> name='set_no_brush_smoothing'
 
->copy_frames_as_clones
++ tooltip='Brush Smoothing: Disabled'
 
-+ Clone frames to clipboard
+> name='set_simple_brush_smoothing'
 
->make_clones_unique
++ tooltip='Brush Smoothing: Basic'
 
-+ Convert clones to unique keyframe instances.
+> name='set_stabilizer_brush_smoothing'
 
->cut_frames
++ tooltip='Brush Smoothing: Stabiliser'
 
-+ Cut frames to clipboard
+> name='set_start_time'
 
->paste_frames
++ tooltip='Set Start Time'
 
-+ Paste frames from clipboard
+> name='set_weighted_brush_smoothing'
 
->set_start_time
++ tooltip='Brush Smoothing: Weighted'
 
-+ Set Start Time
+> name='settings_active_author'
 
->set_end_time
++ tooltip='Active Author Profile'
 
-+ Set End Time
+> name='settings_dockers_menu'
 
->update_playback_range
++ tooltip='Dockers'
 
-+ Update Playback Range
+> name='shearAllLayers'
 
->toggle_playback
++ tooltip='Shear All Layers'
 
-+ Play / pause animation
+> name='shearimage'
 
->stop_playback
++ tooltip='Shear Image'
 
-+ Stop animation
+> name='shearlayer'
 
->previous_frame
++ tooltip='Shear Layer'
 
-+ Change time to previous frame
+> name='shift_brush_color_clockwise'
 
->next_frame
++ tooltip='Shift brush colour hue clockwise'
 
-+ Change time to next frame
+> name='shift_brush_color_counter_clockwise'
 
->previous_keyframe
++ tooltip='Shift brush colour hue counter-clockwise'
 
-+ Change time to previous keyframe
+> name='show-global-selection-mask'
 
->next_keyframe
++ tooltip='Shows global selection as a usual selection mask in <interface>Layers</interface> docker'
 
-+ Change time to next keyframe
+> name='showStatusBar'
 
->previous_matching_keyframe
++ tooltip='Show or hide the status bar'
 
-+ Change time to previous keyframe of the same colour
+> name='show_brush_editor'
 
->next_matching_keyframe
++ tooltip='Show Brush Editor (F5)'
 
-+ Change time to next keyframe of the same colour
+> name='show_brush_presets'
 
->previous_unfiltered_keyframe
++ tooltip='Show Brush Presets (F6)'
 
-+ Change time to previous keyframe that has visible onion skin
+> name='show_snap_options_popup'
 
->next_unfiltered_keyframe
++ tooltip='Show Snap Options Popup (Shift+S)'
 
-+ Change time to next keyframe that has visible onion skin
+> name='show_wg_color_history'
 
->first_frame
++ tooltip='Show colour history'
 
-+ First Frame
+> name='show_wg_color_selector'
 
->last_frame
++ tooltip='Show colour selector (Shift+O)'
 
-+ Last Frame
+> name='show_wg_mypaint_selector'
 
->auto_key
++ tooltip='Show MyPaint selector'
 
-+ Auto Frame Mode
+> name='show_wg_shade_selector'
 
->show_wg_color_selector
++ tooltip='Show shade selector'
 
-+ Show colour selector (Shift+O)
+> name='shrinkselection'
 
->show_wg_shade_selector
++ tooltip='Shrink Selection'
 
-+ Show shade selector
+> name='smoothselection'
 
->show_wg_mypaint_selector
++ tooltip='Smooth'
 
-+ Show MyPaint selector
+> name='softProof'
 
->show_wg_color_history
++ tooltip='Turns on Soft Proofing (Ctrl+Y)'
 
-+ Show colour history
+> name='split_alpha_into_mask'
 
->wgcs_lighten_color
++ tooltip='Alpha into Mask'
 
-+ Increase value, lightness, intensity or luma of the selected colour, depending on selected colour model
+> name='split_alpha_save_merged'
 
->wgcs_darken_color
++ tooltip='Save Merged'
 
-+ Decreases value, lightness, intensity or luma of the selected colour, depending on selected colour model
+> name='split_alpha_write'
 
->wgcs_increase_saturation
++ tooltip='Write as Alpha'
 
-+ Increase saturation of the selected colour
+> name='stop_playback'
 
->wgcs_decrease_saturation
++ tooltip='Stop animation'
 
-+ Decrease saturation of the selected colour
+> name='stroke_selection'
 
->wgcs_shift_hue_clockwise
++ tooltip='Stroke selection'
 
-+ Shift hue of the selected colour clockwise
+> name='stroke_shapes'
 
->wgcs_shift_hue_counterclockwise
++ tooltip='Stroke selected shapes'
 
-+ Shift hue of the selected colour counter-clockwise
+> name='style_menu'
 
->file_new
++ tooltip='Styles'
 
-+ Create new document (Ctrl+N)
+> name='switchToPreviouslyActiveNode'
 
->file_open
++ tooltip='Activate previously selected layer (;)'
 
-+ Open an existing document (Ctrl+O)
+> name='switch_application_language'
 
->file_quit
++ tooltip='Switch Application Language'
 
-+ Quit application (Ctrl+Q)
+> name='switchto_snapshot'
 
->options_configure_toolbars
++ tooltip='Switch to selected snapshot'
 
-+ Configure Toolbars
+> name='sysinfo'
 
->fullscreen
++ tooltip='Show system information for bug reports.'
 
-+ Display the window in full screen (Ctrl+Shift+F)
+> name='tablet_debugger'
 
->file_open_recent
++ tooltip='Toggle Tablet Debugger (Ctrl+Shift+T)'
 
-+ Open a document which was recently opened
+> name='tangents_sharp'
 
->file_save
++ tooltip='Sharp interpolation tangents.'
 
-+ Save
+> name='tangents_smooth'
 
->file_save_as
++ tooltip='Smooth interpolation tangents.'
 
-+ Save document under a new name (Ctrl+Shift+S)
+> name='ten_brushes'
 
->edit_undo
++ tooltip='Assign ten brush presets to ten shortcuts.'
 
-+ Undo last action (Ctrl+Z)
+> name='ten_scripts'
 
->edit_redo
++ tooltip='Assign ten scripts to ten shortcuts.'
 
-+ Redo last undone action (Ctrl+Shift+Z)
+> name='theme_menu'
 
->file_import_animation
++ tooltip='Themes'
 
-+ Import animation frames
+> name='toggle-selection-overlay-mode'
 
->file_import_video_animation
++ tooltip='Toggle Selection Display Mode'
 
-+ Import video animation
+> name='toggle_assistant'
 
->render_animation
++ tooltip='Toggle Snap to Assistants (Ctrl+Shift+L)'
 
-+ Render Animation to GIF, Image Sequence or Video
+> name='toggle_brush_outline'
 
->render_animation_again
++ tooltip='Disable the brush outline, or enable the previously used brush outline shape if already disabled'
 
-+ Render Animation Again
+> name='toggle_display_selection'
 
->file_close_all
++ tooltip='Display Selection (Ctrl+H)'
 
-+ Close All (Ctrl+Shift+W)
+> name='toggle_fg_bg'
 
->file_import_file
++ tooltip='Swap foreground and background colours (X)'
 
-+ Open existing Document as Untitled Document
+> name='toggle_layer_alpha_lock'
 
->file_export_file
++ tooltip='Toggle layer alpha'
 
-+ Export
+> name='toggle_layer_inherit_alpha'
 
->file_export_advanced
++ tooltip='Toggle layer alpha inheritance'
 
-+ Advanced Export
+> name='toggle_layer_lock'
 
->file_documentinfo
++ tooltip='Toggle layer lock'
 
-+ Document Information
+> name='toggle_layer_soloing'
 
->theme_menu
++ tooltip='Toggle layer soloing, temporarily disabling visibility of all non-child layers.'
 
-+ Themes
+> name='toggle_layer_visibility'
 
->view_toggledockers
++ tooltip='Toggle layer visibility'
 
-+ Show Dockers
+> name='toggle_onion_skin'
 
->reset_configurations
++ tooltip='Toggle onion skin'
 
-+ Reset All Settings to Default
+> name='toggle_playback'
 
->view_detached_canvas
++ tooltip='Play / pause animation'
 
-+ Show the canvas on a separate window
+> name='toggle_zoom_to_fit'
 
->view_toggledockertitlebars
++ tooltip='Toggle Fit to View'
 
-+ Show Docker Titlebars
+> name='trim_to_image'
 
->settings_dockers_menu
++ tooltip='Trim to Image Size'
 
-+ Dockers
+> name='undo_polygon_selection'
 
->window
++ tooltip='Undo Polygon Selection Points (Shift+Z)'
 
-+ Window
+> name='unifylayerscolorspace'
 
->style_menu
++ tooltip='Convert all the layers into the image colour space (if they happen to have a different colour space)'
 
-+ Styles
+> name='update_playback_range'
 
->windows_cascade
++ tooltip='Update Playback Range'
 
-+ Cascade
+> name='view_detached_canvas'
 
->windows_tile
++ tooltip='Show the canvas on a separate window'
 
-+ Tile
+> name='view_grid'
 
->windows_next
++ tooltip="Show Grid (Ctrl+Shift+')"
 
-+ Next
+> name='view_lock_guides'
 
->windows_previous
++ tooltip='Lock or unlock guides'
 
-+ Previous
+> name='view_newwindow'
 
->view_newwindow
++ tooltip='New Window'
 
-+ New Window
+> name='view_pixel_grid'
 
->file_close
++ tooltip='Show Pixel Grid'
 
-+ Close (Ctrl+W)
+> name='view_print_size'
 
->file_sessions
++ tooltip='Map the canvas display to print size, based on the image resolution.'
 
-+ Open session manager
+> name='view_ruler'
 
->command_bar_open
++ tooltip='Show Rulers'
 
-+ Open the command bar to search through actions. (Ctrl+Return)
+> name='view_show_canvas_only'
 
->options_configure
++ tooltip='Show just the canvas or the whole window (Tab)'
 
-+ Configure Krita
+> name='view_show_guides'
 
->expanding_spacer_0
++ tooltip='Show or hide guides'
 
-+ Expanding Spacer
+> name='view_snap_bounding_box'
 
->expanding_spacer_1
++ tooltip='Snap Bounding Box'
 
-+ Expanding Spacer
+> name='view_snap_extension'
 
->help_contents
++ tooltip='Snap Extension'
 
-+ Krita Handbook (F1)
+> name='view_snap_image_bounds'
 
->help_report_bug
++ tooltip='Snap Image Bounds'
 
-+ Report Bug
+> name='view_snap_image_center'
 
->switch_application_language
++ tooltip='Snap Image Centre'
 
-+ Switch Application Language
+> name='view_snap_intersection'
 
->help_about_app
++ tooltip='Snap Intersection'
 
-+ About Krita
+> name='view_snap_node'
 
->help_about_kde
++ tooltip='Snap Node'
 
-+ About KDE
+> name='view_snap_orthogonal'
 
->color_space
++ tooltip='Snap Orthogonal'
 
-+ Plugin to change colour space of selected documents.
+> name='view_snap_to_grid'
 
->document_tools
++ tooltip='Snap To Grid (Ctrl+Shift+;)'
 
-+ Plugin to manipulate properties of selected documents.
+> name='view_snap_to_guides'
 
->export_layers
++ tooltip='Snap cursor to guides position'
 
-+ Plugin to export layers from a document.
+> name='view_snap_to_pixel'
 
->filter_manager
++ tooltip='Snap Pixel'
 
-+ Plugin to filters management.
+> name='view_toggle_assistant_previews'
 
->plugin_importer_file
++ tooltip='Show Assistant Previews (Ctrl+Alt+Num+0)'
 
-+ Import Python Plugin from File
+> name='view_toggle_painting_assistants'
 
->plugin_importer_web
++ tooltip='Show Painting Assistants'
 
-+ Import Python Plugin from Web
+> name='view_toggle_reference_images'
 
->python_scripter
++ tooltip='Show Reference Images'
 
-+ Scripter
+> name='view_toggledockers'
 
->ten_brushes
++ tooltip='Show Dockers'
 
-+ Assign ten brush presets to ten shortcuts.
+> name='view_toggledockertitlebars'
 
->activate_preset_1
++ tooltip='Show Docker Titlebars'
 
-+ (Ctrl+Alt+1)
+> name='view_zoom_in'
 
->activate_preset_2
++ tooltip='Zoom In (Ctrl+=)'
 
-+ (Ctrl+Alt+2)
+> name='view_zoom_out'
 
->activate_preset_3
++ tooltip='Zoom Out (Ctrl+-)'
 
-+ (Ctrl+Alt+3)
+> name='vmirror_action'
 
->activate_preset_4
++ tooltip='Vertical Mirror Tool'
 
-+ (Ctrl+Alt+4)
+> name='waveletdecompose'
 
->activate_preset_5
++ tooltip='Wavelet Decompose'
 
-+ (Ctrl+Alt+5)
+> name='wgcs_darken_color'
 
->activate_preset_6
++ tooltip='Decreases value, lightness, intensity or luma of the selected colour, depending on selected colour model'
 
-+ (Ctrl+Alt+6)
+> name='wgcs_decrease_saturation'
 
->activate_preset_7
++ tooltip='Decrease saturation of the selected colour'
 
-+ (Ctrl+Alt+7)
+> name='wgcs_increase_saturation'
 
->activate_preset_8
++ tooltip='Increase saturation of the selected colour'
 
-+ (Ctrl+Alt+8)
+> name='wgcs_lighten_color'
 
->activate_preset_9
++ tooltip='Increase value, lightness, intensity or luma of the selected colour, depending on selected colour model'
 
-+ (Ctrl+Alt+9)
+> name='wgcs_shift_hue_clockwise'
 
->activate_preset_0
++ tooltip='Shift hue of the selected colour clockwise'
 
-+ (Ctrl+Alt+0)
+> name='wgcs_shift_hue_counterclockwise'
 
->ten_scripts
++ tooltip='Shift hue of the selected colour counter-clockwise'
 
-+ Assign ten scripts to ten shortcuts.
+> name='window'
 
->execute_script_1
++ tooltip='Window'
 
-+ (Ctrl+Shift+1)
+> name='windows_cascade'
 
->execute_script_2
++ tooltip='Cascade'
 
-+ (Ctrl+Shift+2)
+> name='windows_next'
 
->execute_script_3
++ tooltip='Next'
 
-+ (Ctrl+Shift+3)
+> name='windows_previous'
 
->execute_script_4
++ tooltip='Previous'
 
-+ (Ctrl+Shift+4)
+> name='windows_tile'
 
->execute_script_5
++ tooltip='Tile'
 
-+ (Ctrl+Shift+5)
+> name='workspaces'
 
->execute_script_6
++ tooltip='Workspaces'
 
-+ (Ctrl+Shift+6)
+> name='wrap_around_h_axis'
 
->execute_script_7
++ tooltip='Wrap Around Horizontally'
 
-+ (Ctrl+Shift+7)
+> name='wrap_around_hv_axis'
 
->execute_script_8
++ tooltip='Wrap Around Both Directions'
 
-+ (Ctrl+Shift+8)
+> name='wrap_around_mode'
 
->execute_script_9
++ tooltip='Wrap Around Mode (Shift+W)'
 
-+ (Ctrl+Shift+9)
+> name='wrap_around_v_axis'
 
->execute_script_10
++ tooltip='Wrap Around Vertically'
 
-+ (Ctrl+Shift+0)
+> name='zoom_to_100pct'
 
->recorder_record_toggle
++ tooltip='Zoom to 100% (Ctrl+0)'
 
-+ Record Timelapse
+> name='zoom_to_fit'
 
->recorder_export
++ tooltip='Fit Canvas to View'
 
-+ Export Timelapse...
+> name='zoom_to_fit_curve'
 
->mainToolBar
++ tooltip='Zoom view to fit curve.'
 
-+ Hide File Toolbar
+> name='zoom_to_fit_height'
 
->editToolBar
++ tooltip='Fit Canvas to View Height'
 
-+ Hide Edit Toolbar
+> name='zoom_to_fit_range'
 
->BrushesAndStuff
++ tooltip='Zoom view to fit channel range.'
 
-+ Hide Brushes and Stuff Toolbar
+> name='zoom_to_fit_width'
+
++ tooltip='Fit Canvas to View Width'

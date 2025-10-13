@@ -8,8 +8,8 @@ tags:
 ---
 Last changed:
 
-06-07-2025 
-00:21
+13-10-2025
+18:30
 ## Introduction
 ---
 Hi, welcome to Sketching Matters. My name is Ondrej and I am an endless beginner. 
