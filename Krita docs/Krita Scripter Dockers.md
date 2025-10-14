@@ -6,85 +6,156 @@ aliases:
 ---
 ```python
 dockers_list = Krita.dockers()
-
 dockers_list.sort(key=lambda x: x.objectName())
 
 print("# Dockers")
 for i in dockers_list:
-	name = i.objectName()
-	print(f'> {name}')
+	id = i.objectName()
+	name = i.windowTitle()
+	print(f'> {id=}\n+ {name=}')
 ```
-
 # Dockers
 
-> AnimationCurvesDocker
+> id='AnimationCurvesDocker'
 
-> ArrangeDocker
++ name='Animation Curves'
 
-> ArtisticColorSelector
+> id='ArrangeDocker'
 
-> ChannelDocker
++ name='Arrange'
 
-> ColorSelectorNg
+> id='ArtisticColorSelector'
 
-> CompositionDocker
++ name='Artistic Colour Selector'
 
-> DigitalMixer
+> id='ChannelDocker'
 
-> GamutMask
++ name='Channels'
 
-> GridDocker
+> id='ColorSelectorNg'
 
-> HistogramDocker
++ name='Advanced Colour Selector'
 
-> History
+> id='CompositionDocker'
 
-> KisLayerBox
++ name='Compositions'
 
-> LogDocker
+> id='DigitalMixer'
 
-> LutDocker
++ name='Digital Colours Mixer'
 
-> OnionSkinsDocker
+> id='GamutMask'
 
-> OverviewDocker
++ name='Gamut Masks'
 
-> PaletteDocker
+> id='GridDocker'
 
-> PatternDocker
++ name='Grid and Guides'
 
-> PresetDocker
+> id='HistogramDocker'
 
-> PresetHistory
++ name='Histogram'
 
-> RecorderDocker
+> id='History'
 
-> SmallColorSelector
++ name='Undo History'
 
-> Snapshot
+> id='KisLayerBox'
 
-> SpecificColorSelector
++ name='Layers'
 
-> StoryboardDocker
+> id='LogDocker'
 
-> SvgSymbolCollectionDocker
++ name='Log Viewer'
 
-> TasksetDocker
+> id='LutDocker'
 
-> TimelineDocker
++ name='LUT Management'
 
-> ToolBox
+> id='OnionSkinsDocker'
 
-> TouchDocker
++ name='Onion Skins'
 
-> WideGamutColorSelector
+> id='OverviewDocker'
 
-> comics_project_manager_docker
++ name='Overview'
 
-> lastdocumentsdocker
+> id='PaletteDocker'
 
-> mixer_slider_docker
++ name='Palette'
 
-> quick_settings_docker
+> id='PatternDocker'
 
-> sharedtooldocker
++ name='Patterns'
+
+> id='PresetDocker'
+
++ name='Brush Presets'
+
+> id='PresetHistory'
+
++ name='Brush Preset History'
+
+> id='RecorderDocker'
+
++ name='Recorder'
+
+> id='SmallColorSelector'
+
++ name='Small Colour Selector'
+
+> id='Snapshot'
+
++ name='Snapshot Docker'
+
+> id='SpecificColorSelector'
+
++ name='Specific Colour Selector'
+
+> id='StoryboardDocker'
+
++ name='Storyboard'
+
+> id='SvgSymbolCollectionDocker'
+
++ name='Symbol Libraries'
+
+> id='TasksetDocker'
+
++ name='Task Sets'
+
+> id='TimelineDocker'
+
++ name='Animation Timeline'
+
+> id='ToolBox'
+
++ name='Toolbox'
+
+> id='TouchDocker'
+
++ name='Touch Docker'
+
+> id='WideGamutColorSelector'
+
++ name='Wide Gamut Colour Selector'
+
+> id='comics_project_manager_docker'
+
++ name='Comics Manager'
+
+> id='lastdocumentsdocker'
+
++ name='Last Documents Docker'
+
+> id='mixer_slider_docker'
+
++ name='Mixer Slider Docker'
+
+> id='quick_settings_docker'
+
++ name='Quick Settings Docker'
+
+> id='sharedtooldocker'
+
++ name='Tool Options'

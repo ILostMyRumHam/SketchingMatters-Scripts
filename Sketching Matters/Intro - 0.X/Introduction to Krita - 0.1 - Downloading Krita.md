@@ -66,7 +66,7 @@ Drawing tablets are incredibly useful for creating digital art. They are not the
 
 Thank you for your attention.
 
-The script to this video is part of the public domain. You can find a link to my scripts in the video description.
+The script to this video is part of the public domain. You can find a link to my video scripts in the description.
 # Related scripts
 ---
 

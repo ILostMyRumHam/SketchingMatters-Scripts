@@ -33,7 +33,7 @@ Beginners get distracted all the time. We can only fail at being beginners if th
 
 Thank you for your attention.
 
-The script to this video is part of the public domain. You can find a link to my scripts in the video description.
+The script to this video is part of the public domain. You can find a link to my video scripts in the description.
 
 # Related scripts 
 

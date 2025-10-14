@@ -61,7 +61,7 @@ Let's stick to Canvas Colour for now. We will cover layers in more detail in a l
 
 Thank you for your attention.
 
-The script to this video is part of the public domain. You can find a link to my scripts in the video description.
+The script to this video is part of the public domain. You can find a link to my video scripts in the description.
 
 
 # Related scripts 
