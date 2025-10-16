@@ -12,10 +12,9 @@ Last changed:
 01:00
 ## Introduction
 ---
-Hi, welcome to Sketching Matters. My name is Ondrej and I am an endless beginner. 
+Hi, welcome to Sketching Matters. My name is Ondra and I am an endless beginner. 
 
 This video was made in collaboration with Computers for Social Change. For more information, visit https://computersforsocialchange.org/. You can read more about this initiative in the video description.
-
 ## What is Krita?
 ---
 
@@ -30,10 +29,10 @@ This video was made in collaboration with Computers for Social Change. For more 
 To download Krita, head over to https://krita.org/en/download/ and follow the instructions for your operating system. Krita has support for Windows, Linux and Mac.
 
 As of the writing of this video's script, the most recent version is Krita 5.2.11
-This is the version I will be using throughout this series. There is not specific reason why I chose this release.
+This is the version I will be using throughout this series. There is not specific reason for why I chose this release.
 If I update my version of Krita at some point throughout this series, I will mention when and why I decided to make that change.
 
-Because Krita is open source, you are not limited to the couple latest releases. If you are working with dated hardware or you wish to experiment with older, more lightweight versions of the programme, you can browse the Old Version Library at https://download.kde.org/Attic/krita/
+Because Krita is open source, you are not limited to the couple latest releases. If you are working with older hardware or you wish to experiment with earlier, more lightweight versions of the programme, you can browse the Old Version Library at https://download.kde.org/Attic/krita/
 
 ## What makes open source different?
 
@@ -57,7 +56,7 @@ Krita is a robust toolbox. The workspace and docker features allow you to focus 
 
 Krita is a professional-grade image-editing software. That means that it supports a wide range of digital illustration devices like drawing tablets. 
 
-To follow along with this series, all you'll need to start making your own creations is a computer that can run some version of Krita and a mouse. If you are using a laptop, a touchpad will do.
+To follow along with this series, all you'll need to start making your own creations in Krita is a computer that can run some version of Krita as well as mouse. If you are using a laptop, a touchpad will do.
 
 Drawing tablets are incredibly useful for creating digital art. They are not the only way to create digital art. 
 

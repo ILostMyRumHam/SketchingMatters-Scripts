@@ -17,17 +17,16 @@ Last changed:
 02:25
 ## Introduction
 ---
-Hi, welcome to Sketching Matters. My name is Ondrej and I am an endless beginner. 
+Hi, welcome to Sketching Matters. My name is Ondra and I am an endless beginner. 
 
 This video was made in collaboration with Computers for Social Change. For more information, visit https://computersforsocialchange.org/. You can read more about this initiative in the video description.
-
 ## Feeling it out
 
 The best way to find out what type of canvas navigation works for you, is by feeling it out. You will most likely end up using several methods to fly across the canvas, all of which are modifiable in the settings. 
 
 But before we get lost in all the options, let's find our way around first.
 
-Let's look at a couple of the movement options. You can also use the horizontal scroll bar to move left and right, and the vertical scroll bar to move up and down. 
+Let's look at a couple of the movement options. You can use the horizontal scroll bar to move left and right, and the vertical scroll bar to move up and down. 
 
 To pan around the canvas, hold the mousewheel or hold the spacebar + left-click while moving your mouse. This switches your relative view of the canvas without moving or transforming anything you draw.
 

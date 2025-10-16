@@ -16,7 +16,7 @@ Last changed:
 01:00
 ## Introduction
 ---
-Hi, welcome to Sketching Matters. My name is Ondrej and I am an endless beginner. 
+Hi, welcome to Sketching Matters. My name is Ondra and I am an endless beginner. 
 
 This video was made in collaboration with Computers for Social Change. For more information, visit https://computersforsocialchange.org/. You can read more about this initiative in the video description.
 
@@ -37,7 +37,7 @@ When you save a Krita document, the newly-created file stores all of the informa
 
 For other purposes than saving and editing your document, or for the purposes of making changes, you can specify a different file extension by using the 'export' feature.
 
-However, all of Krita's useful features that would have come in handy before, like layers and filter settings will likely dissipate into one flat layer. 
+However, all of Krita's useful tools that would have come in handy before, like layers and filter settings will likely dissipate into one flat layer. 
 
 I will talk about exporting your documents in different formats in a future video further down the line. It is also important to note that while Krita uses the .kra format by default, it is not the only format you can use with the programme. 
 

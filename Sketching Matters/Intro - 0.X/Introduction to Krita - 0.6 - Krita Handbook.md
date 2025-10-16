@@ -12,13 +12,14 @@ Last changed:
 02:23
 ## Introduction
 ---
-Hi, welcome to Sketching Matters. My name is Ondrej and I am an endless beginner. 
+Hi, welcome to Sketching Matters. My name is Ondra and I am an endless beginner. 
 
 This video was made in collaboration with Computers for Social Change. For more information, visit https://computersforsocialchange.org/. You can read more about this initiative in the video description.
 
 # How to use the handbook 
+This one will be brief.
 
-In this brief video, we will cover your new best friend while using Krita: the Krita Handbook. 
+Let's cover your new best friend while using Krita: the Krita Handbook. 
 
 A capable software loaded with functionality can get overwhelming. That's why Krita's developers included a handy resource that we can rely on in case of any problems.
 

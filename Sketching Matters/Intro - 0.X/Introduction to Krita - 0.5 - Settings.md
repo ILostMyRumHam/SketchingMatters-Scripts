@@ -11,7 +11,7 @@ Last changed:
 02:23
 ## Introduction
 ---
-Hi, welcome to Sketching Matters. My name is Ondrej and I am an endless beginner. 
+Hi, welcome to Sketching Matters. My name is Ondra and I am an endless beginner. 
 
 This video was made in collaboration with Computers for Social Change. For more information, visit https://computersforsocialchange.org/. You can read more about this initiative in the video description.
 ## I made a mistake
